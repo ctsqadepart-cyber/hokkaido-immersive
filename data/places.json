@@ -361,6 +361,322 @@
    "buildings": "noboribetsu"
   },
   {
+   "id": "moiwa",
+   "region": "doo",
+   "category": "mountain",
+   "coords": [
+    141.3225,
+    43.02222
+   ],
+   "elevation": 530.3,
+   "camera": {
+    "heading": 40,
+    "pitch": -20,
+    "range": 2600
+   },
+   "name": {
+    "zh-TW": "札幌藻岩山夜景",
+    "ja": "札幌 藻岩山の夜景",
+    "en": "Mt. Moiwa, Sapporo"
+   },
+   "summary": {
+    "zh-TW": "海拔 531 公尺、位於札幌市區西南側的山，搭纜車上山可俯瞰整個札幌市街，夜景名列「日本新三大夜景」。",
+    "ja": "札幌市街の南西にそびえる標高531メートルの山。ロープウェイで山頂へ上がると札幌の街が一望でき、夜景は「日本新三大夜景」に選ばれています。",
+    "en": "A 531-m peak on the south-west edge of Sapporo. A ropeway carries you up to a view over the whole city, and its night view is ranked among Japan's 'New Three Great Night Views'."
+   },
+   "history": {
+    "zh-TW": "藻岩山在愛奴語中稱為「インカルシペ」，意思是「眺望之處」。山上保存著大片原始林，1921 年被指定為國家天然紀念物。2012 年由夜景觀光業者組成的「夜景高峰會」選出「日本新三大夜景」，札幌與長崎、北九州並列，藻岩山正是欣賞札幌夜景的代表地點。",
+    "ja": "藻岩山はアイヌ語で「インカルシペ（いつも眺める所）」と呼ばれていました。山には原始林が残り、1921年に国の天然記念物に指定されています。2012年の「夜景サミット」で札幌は長崎・北九州とともに「日本新三大夜景」に選ばれ、その代表的な鑑賞地が藻岩山です。",
+    "en": "In Ainu the mountain was called 'Inkarushpe', 'the place from which one looks out'. Its primeval forest was designated a Natural Monument in 1921. In 2012 a 'Night View Summit' named Sapporo, Nagasaki and Kitakyūshū Japan's 'New Three Great Night Views' — and Mt. Moiwa is the classic place to see Sapporo's."
+   },
+   "tips": {
+    "zh-TW": "從市電「ロープウェイ入口」站可轉乘免費接駁巴士到纜車站，山頂段再轉乘迷你纜車「森林車」；建議日落前上山。",
+    "ja": "市電「ロープウェイ入口」から無料シャトルバスで山麓駅へ。中腹からはミニケーブルカー「もーりすカー」で山頂へ。日没前に上るのがおすすめです。",
+    "en": "From the 'Ropeway-iriguchi' tram stop a free shuttle bus runs to the ropeway; a mini cable car ('Morris Car') covers the last stretch. Go up before sunset."
+   },
+   "photos": [
+    {
+     "file": "藻岩山展望台 (moiwa Mountain) - panoramio (2).jpg",
+     "author": "t-konno",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "藻岩山展望台(moiwa Mountain) - panoramio.jpg",
+     "author": "t-konno",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Japan Sapporo Mt.Moiwa 0052.jpg",
+     "author": "Ermell",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Sapporo Mt Moiwa Observation (184517457).jpeg",
+     "author": "Sorah Fukumori",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "panorama": {
+    "file": "藻岩山展望台 (moiwa Mountain) - panoramio (1).jpg",
+    "author": "t-konno",
+    "license": "CC BY-SA 3.0",
+    "width": 1600,
+    "height": 650
+   },
+   "wiki": {
+    "ja": "藻岩山",
+    "en": "Mount Moiwa",
+    "zh": "藻岩山"
+   }
+  },
+  {
+   "id": "lake-shikotsu",
+   "region": "doo",
+   "category": "lake",
+   "coords": [
+    141.355,
+    42.765
+   ],
+   "elevation": 248.0,
+   "camera": {
+    "heading": 250,
+    "pitch": -16,
+    "range": 9000
+   },
+   "name": {
+    "zh-TW": "支笏湖",
+    "ja": "支笏湖",
+    "en": "Lake Shikotsu"
+   },
+   "summary": {
+    "zh-TW": "被火山環繞的破火山口湖，最深 363 公尺，是日本第二深的湖，也是日本最北的不凍湖；湖水清澈的「支笏湖藍」聞名。",
+    "ja": "火山に囲まれたカルデラ湖で、最大水深363メートルは日本で2番目の深さ。日本最北の不凍湖でもあり、透明度の高い「支笏湖ブルー」で知られます。",
+    "en": "A caldera lake ringed by volcanoes: at 363 m it is Japan's second-deepest lake and its northernmost lake that never freezes, famous for its clear 'Shikotsu blue'."
+   },
+   "history": {
+    "zh-TW": "約 4 萬年前的大規模火山噴發形成了支笏破火山口，之後周圍又長出樽前山、風不死岳與惠庭岳等火山，湖的形狀因而成為今天的模樣。由於水深、湖水不易冷卻，冬季也幾乎不結冰；水質曾多次被環境省評為全國第一。",
+    "ja": "約4万年前の大噴火で支笏カルデラができ、その後、樽前山・風不死岳・恵庭岳などの火山が生まれて今の湖の形になりました。水深が深く冷えにくいため冬も凍らず、水質は環境省の調査で何度も全国1位になっています。",
+    "en": "A huge eruption about 40,000 years ago created the Shikotsu caldera; later volcanoes — Tarumae, Fuppushi and Eniwa — grew around it and shaped today's lake. Its depth keeps it from freezing in winter, and it has repeatedly topped the Environment Ministry's national water-quality survey."
+   },
+   "tips": {
+    "zh-TW": "距新千歲機場約 40 分鐘車程；冬季（1 月下旬～2 月中旬）有「千歲・支笏湖冰濤祭」。",
+    "ja": "新千歳空港から車で約40分。冬（1月下旬〜2月中旬）は「千歳・支笏湖氷濤まつり」が開かれます。",
+    "en": "About 40 minutes by car from New Chitose Airport. In winter (late January to mid-February) the Chitose-Shikotsu Ice Festival is held here."
+   },
+   "photos": [
+    {
+     "file": "Lake Shikotsu Mt Fuppushi01bs4272.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Mount Tarumae.jpg",
+     "author": "The original uploader was Kunchan at English Wikipedia.",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "20181107 Shikotsuko 6294 (48437034162).jpg",
+     "author": "Ray Swi-hymn from Sijhih-Taipei, Taiwan",
+     "license": "CC BY-SA 2.0"
+    },
+    {
+     "file": "支笏湖 - panoramio - t-konno.jpg",
+     "author": "t-konno",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "支笏湖",
+    "en": "Lake Shikotsu",
+    "zh": "支笏湖"
+   }
+  },
+  {
+   "id": "yotei-niseko",
+   "region": "doo",
+   "category": "mountain",
+   "coords": [
+    140.81139,
+    42.82667
+   ],
+   "elevation": 1884.2,
+   "camera": {
+    "heading": 120,
+    "pitch": -12,
+    "range": 15000
+   },
+   "name": {
+    "zh-TW": "羊蹄山與二世谷",
+    "ja": "羊蹄山とニセコ",
+    "en": "Mt. Yōtei & Niseko"
+   },
+   "summary": {
+    "zh-TW": "標高 1,898 公尺、外形端正的火山，被稱為「蝦夷富士」；山腳西側的二世谷以粉雪滑雪場享譽國際。",
+    "ja": "標高1,898メートル、整った円すい形から「蝦夷富士」と呼ばれる火山。西のふもとのニセコはパウダースノーのスキー場として世界的に有名です。",
+    "en": "A beautifully symmetrical 1,898-m volcano nicknamed 'Ezo Fuji'. Niseko, at its western foot, is world-famous for powder-snow skiing."
+   },
+   "history": {
+    "zh-TW": "羊蹄山是日本百名山之一，山頂有直徑約 700 公尺的火口。落在山上的雨雪經過數十年滲入地下，在山麓各地湧出，京極町的「吹出湧水」被選入日本名水百選。冬季從日本海吹來的冷空氣帶來大量乾燥的粉雪，使二世谷吸引了來自世界各地的滑雪客。",
+    "ja": "羊蹄山は日本百名山の一つで、山頂には直径約700メートルの火口があります。山に降った雨や雪は長い年月をかけて地下を流れ、ふもとの各地で湧き出しており、京極町の「ふきだし湧水」は名水百選に選ばれています。冬は日本海からの寒気が乾いたパウダースノーをもたらし、ニセコには世界中からスキーヤーが集まります。",
+    "en": "Yōtei is one of Japan's '100 Famous Mountains', with a summit crater about 700 m across. Rain and snow that fall on it seep underground for years before welling up around its base — the Fukidashi spring in Kyōgoku is one of Japan's '100 Exquisite Waters'. In winter cold air from the Sea of Japan brings dry powder snow that draws skiers to Niseko from around the world."
+   },
+   "tips": {
+    "zh-TW": "京極町的吹出公園可以裝取湧水；5 月下旬到 6 月初，附近的芝櫻與殘雪的羊蹄山同框很美。",
+    "ja": "京極町のふきだし公園では湧水を汲めます。5月下旬〜6月上旬は芝桜と残雪の羊蹄山の組み合わせがきれいです。",
+    "en": "You can fill a bottle at the Fukidashi Park spring in Kyōgoku. In late May to early June, moss phlox in bloom below the still-snowy peak makes a lovely picture."
+   },
+   "photos": [
+    {
+     "file": "Yotei-zan-from-hirafu.jpg",
+     "author": "Oga from ja, the copyright holder of this work, hereby publishes it under the fo",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Mount Yotei from Mount Shiribetsu.jpg",
+     "author": "Alpsdake",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "羊蹄山 (17411740943).jpg",
+     "author": "daita saru",
+     "license": "CC BY 2.0"
+    },
+    {
+     "file": "20181105 Fukidashi 4675 (48428800696).jpg",
+     "author": "Ray Swi-hymn from Sijhih-Taipei, Taiwan",
+     "license": "CC BY-SA 2.0"
+    }
+   ],
+   "wiki": {
+    "ja": "羊蹄山",
+    "en": "Mount Yōtei",
+    "zh": "羊蹄山"
+   }
+  },
+  {
+   "id": "upopoy",
+   "region": "doo",
+   "category": "culture",
+   "coords": [
+    141.36553,
+    42.56028
+   ],
+   "elevation": 9.0,
+   "camera": {
+    "heading": 200,
+    "pitch": -28,
+    "range": 1300
+   },
+   "name": {
+    "zh-TW": "烏波波伊（民族共生象徵空間）",
+    "ja": "ウポポイ（民族共生象徴空間）",
+    "en": "Upopoy National Ainu Museum and Park"
+   },
+   "summary": {
+    "zh-TW": "2020 年在白老町波羅多湖畔開幕的愛奴文化設施，包含國立愛奴民族博物館、傳統家屋與舞蹈表演。",
+    "ja": "2020年に白老町のポロト湖畔に開業したアイヌ文化の拠点。国立アイヌ民族博物館や伝統的なコタン（集落）、古式舞踊の上演があります。",
+    "en": "Opened in 2020 on Lake Poroto in Shiraoi, this centre for Ainu culture includes the National Ainu Museum, a reconstructed village (kotan) and traditional dance performances."
+   },
+   "history": {
+    "zh-TW": "愛奴族是北海道、樺太（庫頁島）與千島群島的原住民族，2019 年施行的《愛奴施策推進法》首次在法律上明確承認其為原住民族。「烏波波伊」在愛奴語中意為「（大家一起）唱歌」。愛奴古式舞蹈已列入聯合國教科文組織人類非物質文化遺產。",
+    "ja": "アイヌ民族は北海道・樺太・千島列島の先住民族で、2019年施行のアイヌ施策推進法で初めて法律上も先住民族と明記されました。「ウポポイ」はアイヌ語で「（おおぜいで）歌うこと」。アイヌ古式舞踊はユネスコの無形文化遺産に登録されています。",
+    "en": "The Ainu are the indigenous people of Hokkaido, Sakhalin and the Kuril Islands; a 2019 law recognised them as an indigenous people for the first time. 'Upopoy' means '(many people) singing together' in Ainu. Traditional Ainu dance is inscribed on UNESCO's Intangible Cultural Heritage list."
+   },
+   "tips": {
+    "zh-TW": "JR 白老站步行約 10 分鐘；建議預留半天，配合舞蹈與樂器演出的時間表參觀。",
+    "ja": "JR白老駅から徒歩約10分。半日ほど時間をとり、古式舞踊や楽器演奏のスケジュールに合わせて回るのがおすすめです。",
+    "en": "About 10 minutes' walk from JR Shiraoi Station. Allow half a day and plan around the dance and music performance times."
+   },
+   "photos": [
+    {
+     "file": "Shiraoi-upopoy 36.jpg",
+     "author": "Higa4",
+     "license": "CC0"
+    },
+    {
+     "file": "Lake Poroto seen from National Ainu Museum.jpg",
+     "author": "掬茶",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Cotton garment in National Ainu Museum.jpg",
+     "author": "掬茶",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Shiraoi-upopoy 42.jpg",
+     "author": "Higa4",
+     "license": "CC0"
+    }
+   ],
+   "wiki": {
+    "ja": "ウポポイ",
+    "en": "Upopoy"
+   }
+  },
+  {
+   "id": "cape-erimo",
+   "region": "doo",
+   "category": "cape",
+   "coords": [
+    143.24917,
+    41.92444
+   ],
+   "elevation": 0.0,
+   "camera": {
+    "heading": 200,
+    "pitch": -22,
+    "range": 1600
+   },
+   "name": {
+    "zh-TW": "襟裳岬",
+    "ja": "襟裳岬",
+    "en": "Cape Erimo"
+   },
+   "summary": {
+    "zh-TW": "日高山脈沉入太平洋的末端，岩礁向海中延伸約 2 公里；以強風著稱，岩礁上可看到斑海豹。",
+    "ja": "日高山脈が太平洋に沈み込む先端で、岩礁が沖へ約2キロ続きます。強い風で知られ、岩礁ではゼニガタアザラシが見られます。",
+    "en": "Where the Hidaka Mountains plunge into the Pacific, with reefs running about 2 km out to sea. It is famously windy, and Kuril harbour seals haul out on the rocks."
+   },
+   "history": {
+    "zh-TW": "襟裳岬一年中風速超過每秒 10 公尺的日子據說有 260 天以上。明治以後因燃料砍伐與放牧，岬角一帶森林消失，飛砂讓海水混濁、漁獲大減，被稱為「襟裳沙漠」。1953 年起漁民與營林署花了數十年種草植樹，讓綠地重新回來，漁業也隨之恢復。",
+    "ja": "えりも岬は風速10メートル以上の日が年間260日を超えるといわれます。明治以降、燃料用の伐採や放牧で森が失われ、飛砂で海が濁って漁業が打撃を受け「えりも砂漠」と呼ばれました。1953年から漁民と営林署が数十年かけて緑化を進め、森と漁業がよみがえりました。",
+    "en": "Winds above 10 m/s are said to blow on more than 260 days a year. After the Meiji era, logging for fuel and grazing stripped the cape bare; blowing sand clouded the sea and ruined the fishing — it became known as the 'Erimo Desert'. From 1953 fishermen and foresters spent decades replanting it, and both the forest and the fishery recovered."
+   },
+   "tips": {
+    "zh-TW": "岬上的「風之館」可體驗強風並用望遠鏡觀察海豹；夏季常起霧。",
+    "ja": "「風の館」では強風体験や望遠鏡でのアザラシ観察ができます。夏は霧が出やすいです。",
+    "en": "At the 'Wind House' you can feel gale-force wind and watch the seals through telescopes. Fog is common in summer."
+   },
+   "photos": [
+    {
+     "file": "2013-09-08 Cape Erimo.jpg",
+     "author": "A_CUVE",
+     "license": "CC BY-SA 2.0"
+    },
+    {
+     "file": "Erimo misaki 01.JPG",
+     "author": "Captain76",
+     "license": "Public domain"
+    },
+    {
+     "file": "CAPE ERIMO LIGHTHOUSE.JPG",
+     "author": "Highten31",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "01襟裳で牛を衛る自衛隊IMG 6616.jpg",
+     "author": "Kireinakokoro",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "ja": "襟裳岬",
+    "en": "Cape Erimo",
+    "zh": "襟裳岬"
+   }
+  },
+  {
    "id": "hakodate-yama",
    "region": "donan",
    "category": "landmark",
@@ -672,6 +988,310 @@
     "zh": "松前城"
    },
    "buildings": "matsumae"
+  },
+  {
+   "id": "tachimachi",
+   "region": "donan",
+   "category": "cape",
+   "coords": [
+    140.72104,
+    41.7446
+   ],
+   "elevation": 2.3,
+   "camera": {
+    "heading": 160,
+    "pitch": -22,
+    "range": 900
+   },
+   "name": {
+    "zh-TW": "立待岬",
+    "ja": "立待岬",
+    "en": "Cape Tachimachi"
+   },
+   "summary": {
+    "zh-TW": "函館山東南端面向津輕海峽的斷崖岬角，天氣好時可望見對岸本州的下北半島。",
+    "ja": "函館山の南東端、津軽海峡に面した断崖の岬。晴れた日には対岸の本州・下北半島が見えます。",
+    "en": "A cliff-top cape at the south-east tip of Mt. Hakodate, facing the Tsugaru Strait; on clear days you can see the Shimokita Peninsula on Honshu."
+   },
+   "history": {
+    "zh-TW": "「立待」之名一般認為來自愛奴語「ピウシ」，意指站在岩上等待魚群、伺機捕魚的地方。岬上有歌人與謝野寬、與謝野晶子夫婦的歌碑，附近則是詩人石川啄木一族的墓。",
+    "ja": "「立待」の名は、岩の上に立って魚を待ち、やすで突いたことを意味するアイヌ語「ピウシ」に由来するといわれます。岬には与謝野寛・晶子夫妻の歌碑があり、近くには石川啄木一族の墓があります。",
+    "en": "The name is thought to come from the Ainu 'piushi', a place where one stood on the rocks waiting to spear fish. The cape has a poetry monument to Yosano Hiroshi and Akiko, and the grave of the poet Ishikawa Takuboku's family is nearby."
+   },
+   "tips": {
+    "zh-TW": "7 月前後崖上開滿黃色的萱草花；冬季通往岬角的道路可能封閉，出發前請確認。",
+    "ja": "7月ごろは崖の上にエゾカンゾウの黄色い花が咲きます。冬は岬への道路が閉鎖されることがあるので事前に確認を。",
+    "en": "Around July the cliff top turns yellow with day lilies. The road to the cape may be closed in winter, so check before you go."
+   },
+   "photos": [
+    {
+     "file": "立待岬の風景20210723-IMG 5203.jpg",
+     "author": "くろふね",
+     "license": "CC BY 4.0"
+    },
+    {
+     "file": "CapeTachimachiView1.JPG",
+     "author": "Ippukucho",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "立待岬の風景20210723-IMG 5190.jpg",
+     "author": "くろふね",
+     "license": "CC BY 4.0"
+    },
+    {
+     "file": "CapeTachimachiView2.JPG",
+     "author": "Ippukucho",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "立待岬",
+    "zh": "立待岬"
+   }
+  },
+  {
+   "id": "yunokawa",
+   "region": "donan",
+   "category": "onsen",
+   "coords": [
+    140.787,
+    41.775
+   ],
+   "elevation": 3.8,
+   "camera": {
+    "heading": 200,
+    "pitch": -28,
+    "range": 1600
+   },
+   "name": {
+    "zh-TW": "湯之川溫泉",
+    "ja": "湯の川温泉",
+    "en": "Yunokawa Onsen"
+   },
+   "summary": {
+    "zh-TW": "函館市區東側、面向津輕海峽的溫泉街，離機場只要約 10 分鐘車程，市電終點站就在溫泉街上。",
+    "ja": "函館市街の東、津軽海峡に面した温泉街。空港から車で約10分で、市電の終点も温泉街にあります。",
+    "en": "Hakodate's hot-spring town, on the Tsugaru Strait east of the city centre — just 10 minutes by car from the airport, with the tram line ending right in town."
+   },
+   "history": {
+    "zh-TW": "相傳 1653 年松前藩主之子久病不癒，在此泡湯後康復，湯之川溫泉從此聞名，是北海道歷史悠久的溫泉之一。附近的函館市熱帶植物園冬季會讓日本獼猴泡溫泉，成為冬天的人氣景象。",
+    "ja": "1653年、松前藩主の子の病がこの湯で治ったという言い伝えがあり、北海道でも歴史の古い温泉の一つです。近くの函館市熱帯植物園では冬になるとニホンザルが温泉に入り、冬の名物になっています。",
+    "en": "Legend says that in 1653 a sick son of the Matsumae lord was cured here, and the spa has been known ever since — one of Hokkaido's oldest. In winter the Japanese macaques at the nearby Hakodate Tropical Botanical Garden take to their own hot pool."
+   },
+   "tips": {
+    "zh-TW": "獼猴泡湯大約在 12 月到隔年 5 月；溫泉街有免費足湯。",
+    "ja": "サルの温泉入浴はおおむね12月〜翌年5月。温泉街には無料の足湯があります。",
+    "en": "The monkeys bathe roughly from December to May. There is a free foot bath in the onsen town."
+   },
+   "photos": [
+    {
+     "file": "Yunokawa Onsen Hakodate Hokkaido Japan14n.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Japanese monkey of Hakodate Tropical Botanical Garden.B.JPG",
+     "author": "Sakaori (talk)",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Yunokawa Onsen Hakodate Hokkaido Japan02n.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "函館海灘 Beach of Hakodate - panoramio.jpg",
+     "author": "lienyuan lee",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "湯の川温泉",
+    "en": "Yunokawa Onsen"
+   }
+  },
+  {
+   "id": "esan",
+   "region": "donan",
+   "category": "mountain",
+   "coords": [
+    141.16639,
+    41.80472
+   ],
+   "elevation": 611.8,
+   "camera": {
+    "heading": 30,
+    "pitch": -18,
+    "range": 5000
+   },
+   "name": {
+    "zh-TW": "惠山",
+    "ja": "恵山",
+    "en": "Mt. Esan"
+   },
+   "summary": {
+    "zh-TW": "龜田半島東端、海拔 618 公尺的活火山，山腹處處冒著噴氣；初夏有大片杜鵑花開滿山麓。",
+    "ja": "亀田半島の東端にある標高618メートルの活火山。山腹のあちこちから噴気が上がり、初夏にはふもとをツツジが埋め尽くします。",
+    "en": "A 618-m active volcano at the eastern tip of the Kameda Peninsula, steaming from vents across its slopes; in early summer its foot is covered in azaleas."
+   },
+   "history": {
+    "zh-TW": "惠山是至今仍有噴氣活動的火山，山頂附近岩石裸露、寸草不生，與海岸邊的綠意形成強烈對比。一帶被劃為道立自然公園，山麓的杜鵑公園約有 60 萬株杜鵑。",
+    "ja": "恵山はいまも噴気活動を続ける火山で、山頂付近は岩肌がむき出しになり、海辺の緑と強いコントラストを見せます。一帯は道立自然公園で、ふもとのつつじ公園にはおよそ60万株のツツジがあります。",
+    "en": "Esan is still active, its bare, rocky upper slopes contrasting sharply with the green coast below. The area is a prefectural natural park, and the azalea park at its foot holds some 600,000 bushes."
+   },
+   "tips": {
+    "zh-TW": "杜鵑花期約 5 月中旬到 6 月上旬；登山前請確認火山相關的資訊與規定。",
+    "ja": "ツツジの見ごろは5月中旬〜6月上旬。登山の前には火山情報と規制を確認しましょう。",
+    "en": "The azaleas peak from mid-May to early June. Check volcanic advisories and any restrictions before hiking."
+   },
+   "photos": [
+    {
+     "file": "Mt ESAN 3.JPG",
+     "author": "Highten31",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "恵山岬 - panoramio.jpg",
+     "author": "Yobito KAYANUMA",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "御崎町 - panoramio.jpg",
+     "author": "Yobito KAYANUMA",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Natowa Esan (Michinoeki) 2.JPG",
+     "author": "Route275",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "恵山",
+    "zh": "惠山"
+   }
+  },
+  {
+   "id": "trappist",
+   "region": "donan",
+   "category": "church",
+   "coords": [
+    140.57,
+    41.7396
+   ],
+   "elevation": 62.3,
+   "camera": {
+    "heading": 0,
+    "pitch": -26,
+    "range": 1100
+   },
+   "name": {
+    "zh-TW": "燈塔聖母特拉普派修道院",
+    "ja": "灯台の聖母トラピスト修道院",
+    "en": "Trappist Monastery of Our Lady of the Lighthouse"
+   },
+   "summary": {
+    "zh-TW": "北斗市當別的天主教男子修道院，筆直的杉樹與白楊林蔭道盡頭是紅磚建築，修道院製作的奶油餅乾也很有名。",
+    "ja": "北斗市当別にあるカトリックの男子修道院。スギとポプラの並木道の先に赤レンガの建物が建ち、修道院でつくるバター飴やクッキーも有名です。",
+    "en": "A Catholic monastery for men in Tōbetsu, Hokuto. An avenue of cedars and poplars leads to its red-brick buildings, and the butter sweets and cookies made by the monks are well known."
+   },
+   "history": {
+    "zh-TW": "修道院創立於 1896 年，是日本第一座特拉普派（嚴規熙篤會）男子修道院。修士們遵循「祈禱與勞動」的生活，開墾土地、經營酪農，修道院的乳製品也因此傳開。",
+    "ja": "1896年に創立された、日本で最初のトラピスト（厳律シトー会）の男子修道院です。修道士は「祈り、働け」の戒律のもとで土地を開き酪農を営み、修道院の乳製品が知られるようになりました。",
+    "en": "Founded in 1896, it was Japan's first Trappist (Cistercian of the Strict Observance) monastery for men. Living by 'pray and work', the monks cleared the land and took up dairy farming, which is how the monastery's dairy products became known."
+   },
+   "tips": {
+    "zh-TW": "修道院內部一般不開放，可在林蔭道與前庭參觀並在販賣部購買點心；請保持安靜。",
+    "ja": "修道院の内部は原則非公開。並木道と前庭を散策し、売店でお菓子を買えます。静かに見学しましょう。",
+    "en": "The monastery itself is generally closed to visitors; walk the avenue and front garden and buy sweets at the shop — and please keep quiet."
+   },
+   "photos": [
+    {
+     "file": "トラピストゲート - panoramio.jpg",
+     "author": "pakku",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Tobetsu Trappist Monastery.JPG",
+     "author": "DrTerraKhan",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Approach to the Tobetsu Trappist Monastery in snow 20260214c.jpg",
+     "author": "掬茶",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Cherry blossoms and the Gate of Entrance of Tobetsu Trappist Monastery.JPG",
+     "author": "DrTerraKhan",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "トラピスト修道院"
+   }
+  },
+  {
+   "id": "okushiri",
+   "region": "donan",
+   "category": "coast",
+   "coords": [
+    139.51689,
+    42.16689
+   ],
+   "elevation": 1.9,
+   "camera": {
+    "heading": 250,
+    "pitch": -18,
+    "range": 22000
+   },
+   "name": {
+    "zh-TW": "奧尻島",
+    "ja": "奥尻島",
+    "en": "Okushiri Island"
+   },
+   "summary": {
+    "zh-TW": "北海道西南方日本海上的島嶼，海水清澈，港口旁形似鍋子提把的「鍋釣岩」是島的象徵，海膽也很有名。",
+    "ja": "北海道南西沖の日本海に浮かぶ島。海の透明度が高く、港近くの鍋のつるのような形の「鍋釣岩」が島のシンボル。ウニも有名です。",
+    "en": "An island in the Sea of Japan off south-west Hokkaido, with crystal-clear water. Nabetsuru-iwa, a rock shaped like a pot handle near the port, is its symbol, and its sea urchin is famous."
+   },
+   "history": {
+    "zh-TW": "1993 年 7 月 12 日深夜發生北海道南西沖地震，巨大海嘯數分鐘內就襲擊奧尻島，南端的青苗地區受創最重，島上死亡與失蹤者約 200 人。之後全島興建防潮堤與避難設施，「奧尻島海嘯館」記錄了災害與重建的經過。",
+    "ja": "1993年7月12日の深夜に北海道南西沖地震が発生し、数分で大津波が奥尻島を襲いました。南端の青苗地区を中心に、島内の死者・行方不明者は約200人にのぼりました。その後、防潮堤や避難施設が整えられ、「奥尻島津波館」が災害と復興の歩みを伝えています。",
+    "en": "Late on 12 July 1993 the Hokkaido Nansei-oki earthquake struck, and within minutes a huge tsunami hit Okushiri. The Aonae district at the island's southern tip was worst hit; about 200 people on the island died or went missing. Sea walls and evacuation facilities were built afterwards, and the Okushiri Tsunami Museum records the disaster and the recovery."
+   },
+   "tips": {
+    "zh-TW": "從江差港搭渡輪約 2 小時 10 分；海膽季約在 6～8 月。",
+    "ja": "江差港からフェリーで約2時間10分。ウニの旬はおおむね6〜8月です。",
+    "en": "The ferry from Esashi takes about 2 hours 10 minutes. Sea-urchin season is roughly June to August."
+   },
+   "photos": [
+    {
+     "file": "Nabetsuru iwa 2011.JPG",
+     "author": "Soica2001 (talk)",
+     "license": "Public domain"
+    },
+    {
+     "file": "Cape Inaho lighthouse.JPG",
+     "author": "Soica2001 (talk)",
+     "license": "Public domain"
+    },
+    {
+     "file": "Nagahama coast 2011.JPG",
+     "author": "Soica2001 (talk)",
+     "license": "Public domain"
+    },
+    {
+     "file": "Okushiri Horonai Dodo39.JPG",
+     "author": "Soica2001 (talk)",
+     "license": "Public domain"
+    }
+   ],
+   "wiki": {
+    "ja": "奥尻島",
+    "en": "Okushiri Island"
+   }
   },
   {
    "id": "farm-tomita",
@@ -996,6 +1616,321 @@
     "ja": "利尻島",
     "en": "Rishiri Island",
     "zh": "利尻島"
+   }
+  },
+  {
+   "id": "asahiyama-zoo",
+   "region": "dohoku",
+   "category": "zoo",
+   "coords": [
+    142.47978,
+    43.76803
+   ],
+   "elevation": 189.0,
+   "camera": {
+    "heading": 90,
+    "pitch": -30,
+    "range": 1000
+   },
+   "name": {
+    "zh-TW": "旭山動物園",
+    "ja": "旭山動物園",
+    "en": "Asahiyama Zoo"
+   },
+   "summary": {
+    "zh-TW": "日本最北的動物園，以展示動物自然行為的「行動展示」聞名，北極熊、企鵝與海豹的設施最受歡迎。",
+    "ja": "日本最北の動物園。動物本来の動きを見せる「行動展示」で知られ、ホッキョクグマやペンギン、アザラシの施設が人気です。",
+    "en": "Japan's northernmost zoo, known for 'behavioural exhibits' that let animals act naturally — the polar bears, penguins and seals are the favourites."
+   },
+   "history": {
+    "zh-TW": "旭山動物園由旭川市於 1967 年開設。1990 年代入園人數大減，一度面臨關閉危機，飼育員們構思出讓遊客從水中隧道看企鵝「飛翔」、從圓柱水槽看海豹上下穿梭的展示方式，2000 年代人氣大翻身，成為全國知名的動物園。",
+    "ja": "旭山動物園は1967年に旭川市が開設しました。1990年代に入園者が激減して閉園の危機に陥りましたが、飼育員たちが考えた、水中トンネルでペンギンが「飛ぶ」姿や円柱水槽を行き来するアザラシを見せる展示で2000年代に大人気となり、全国に知られる動物園になりました。",
+    "en": "The city of Asahikawa opened the zoo in 1967. Visitor numbers collapsed in the 1990s and it nearly closed, but its keepers devised exhibits such as an underwater tunnel where penguins 'fly' and a vertical tube the seals swim through. In the 2000s it became one of Japan's best-known zoos."
+   },
+   "tips": {
+    "zh-TW": "冬季（約 12 月下旬～3 月中旬）有國王企鵝在雪地上散步的「企鵝散步」；冬季開園時間較短。",
+    "ja": "冬（12月下旬〜3月中旬ごろ）はキングペンギンが雪の上を歩く「ペンギンの散歩」があります。冬は開園時間が短くなります。",
+    "en": "In winter (roughly late December to mid-March) the king penguins go for their famous walk through the snow. Opening hours are shorter in winter."
+   },
+   "photos": [
+    {
+     "file": "旭山動物園‐ホッキョクグマ1 - panoramio.jpg",
+     "author": "senryuto",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "旭山動物園 (2310667970).jpg",
+     "author": "Yamaguchi Yoshiaki from Japan",
+     "license": "CC BY-SA 2.0"
+    },
+    {
+     "file": "旭山動物園‐アザラシ - panoramio.jpg",
+     "author": "senryuto",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "旭山動物園‐ペンギン5 - panoramio.jpg",
+     "author": "senryuto",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "旭川市旭山動物園",
+    "en": "Asahiyama Zoo",
+    "zh": "旭川市旭山動物園"
+   }
+  },
+  {
+   "id": "shikisai-no-oka",
+   "region": "dohoku",
+   "category": "flower",
+   "coords": [
+    142.465,
+    43.529
+   ],
+   "elevation": 305.4,
+   "camera": {
+    "heading": 120,
+    "pitch": -22,
+    "range": 1300
+   },
+   "name": {
+    "zh-TW": "美瑛 四季彩之丘",
+    "ja": "美瑛 四季彩の丘",
+    "en": "Shikisai-no-Oka, Biei"
+   },
+   "summary": {
+    "zh-TW": "美瑛丘陵上的大型花田，各色花卉排成彩虹般的條紋，背後是十勝岳連峰。",
+    "ja": "美瑛の丘に広がる花畑。色とりどりの花が虹のような縞模様を描き、背後には十勝岳連峰が連なります。",
+    "en": "A vast flower farm on Biei's hills, its blooms planted in rainbow stripes with the Tokachi range behind."
+   },
+   "history": {
+    "zh-TW": "美瑛一帶因起伏的丘陵與麥田、馬鈴薯田交織成的「拼布之路」景觀而聞名，1970 年代以後攝影家拍下的丘陵風景讓它廣為人知。四季彩之丘從春天到秋天輪流種植鬱金香、薰衣草、向日葵與一串紅等花卉。",
+    "ja": "美瑛は、なだらかな丘に麦やジャガイモの畑が織りなす「パッチワークの路」の景観で知られ、1970年代以降、写真家が撮った丘の風景で広く知られるようになりました。四季彩の丘では春から秋までチューリップ、ラベンダー、ヒマワリ、サルビアなどが順に咲きます。",
+    "en": "Biei is known for its 'Patchwork Road' of rolling hills quilted with wheat and potato fields, made famous by photographers from the 1970s on. At Shikisai-no-Oka tulips, lavender, sunflowers, salvia and more bloom in turn from spring to autumn."
+   },
+   "tips": {
+    "zh-TW": "花田最盛期約 7～8 月；周邊農田是私人土地，請勿進入田中拍照。",
+    "ja": "花の最盛期は7〜8月ごろ。周辺の畑は私有地なので、畑に入っての撮影はやめましょう。",
+    "en": "The flowers peak around July–August. The surrounding fields are private farmland — please don't walk into them for photos."
+   },
+   "photos": [
+    {
+     "file": "展望花畑 四季彩の丘.jpg",
+     "author": "T-konno",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Hokkaido - Biei, 四季彩の丘 july 2007 (940778573).jpg",
+     "author": "yoppy from Kawasaki, Kanagawa, Japan",
+     "license": "CC BY 2.0"
+    },
+    {
+     "file": "Shikisai-no-oka 2.jpg",
+     "author": "lumoplank",
+     "license": "CC0"
+    },
+    {
+     "file": "140726 Shikisai-no-oka Biei Hokkaido Japan01n.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    }
+   ],
+   "wiki": {
+    "ja": "四季彩の丘",
+    "zh": "四季彩之丘"
+   }
+  },
+  {
+   "id": "sounkyo",
+   "region": "dohoku",
+   "category": "nature",
+   "coords": [
+    142.97717,
+    43.71906
+   ],
+   "elevation": 655.1,
+   "camera": {
+    "heading": 120,
+    "pitch": -18,
+    "range": 4000
+   },
+   "name": {
+    "zh-TW": "層雲峽",
+    "ja": "層雲峡",
+    "en": "Sōunkyō Gorge"
+   },
+   "summary": {
+    "zh-TW": "石狩川切割出的峽谷，兩側是高聳的柱狀節理斷崖，「銀河瀑布」與「流星瀑布」並列；也是大雪山登山的門戶。",
+    "ja": "石狩川が刻んだ峡谷で、両岸に柱状節理の断崖がそびえ、「銀河の滝」と「流星の滝」が並んで落ちます。大雪山登山の玄関口でもあります。",
+    "en": "A gorge cut by the Ishikari River, walled by cliffs of columnar-jointed rock, where the 'Milky Way' and 'Shooting Star' falls plunge side by side; it is also a gateway to Daisetsuzan."
+   },
+   "history": {
+    "zh-TW": "約 3 萬年前大雪山的火山噴發留下厚厚的熔結凝灰岩，冷卻時形成柱狀節理，再經石狩川侵蝕成長約 24 公里的峽谷。這裡是日本最早可賞紅葉的地方之一，黑岳一帶 9 月中旬就開始變色。",
+    "ja": "約3万年前の大雪山の噴火でできた厚い溶結凝灰岩が、冷えるときに柱状節理をつくり、それを石狩川が削って約24キロの峡谷になりました。日本で最も早く紅葉が見られる場所の一つで、黒岳では9月中旬から色づき始めます。",
+    "en": "Thick welded tuff from a Daisetsuzan eruption about 30,000 years ago cracked into columns as it cooled, and the Ishikari River carved it into a gorge some 24 km long. It is one of the first places in Japan to see autumn colours — on Mt. Kurodake they begin in mid-September."
+   },
+   "tips": {
+    "zh-TW": "層雲峽溫泉可搭黑岳纜車與吊椅上山；冬季有冰瀑祭。",
+    "ja": "層雲峡温泉から黒岳ロープウェイとリフトで山へ。冬は氷瀑まつりが開かれます。",
+    "en": "From Sōunkyō Onsen the Kurodake ropeway and chairlift take you up the mountain. In winter there is an ice-fall festival."
+   },
+   "photos": [
+    {
+     "file": "銀河瀑布 Gin Ga no Taki - panoramio.jpg",
+     "author": "lienyuan lee",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "銀河之瀧 Gin Ga Falls - panoramio.jpg",
+     "author": "lienyuan lee",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Kurodake, Daisetsuzan Volcanic Group - Kurodake6052.jpg",
+     "author": "lumoplank",
+     "license": "CC0"
+    },
+    {
+     "file": "秋函（Autumn in valley） - panoramio.jpg",
+     "author": "pakku",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "層雲峡",
+    "en": "Sōunkyō",
+    "zh": "層雲峽"
+   }
+  },
+  {
+   "id": "rebun",
+   "region": "dohoku",
+   "category": "flower",
+   "coords": [
+    141.03,
+    45.36
+   ],
+   "elevation": 288.9,
+   "camera": {
+    "heading": 0,
+    "pitch": -18,
+    "range": 26000
+   },
+   "name": {
+    "zh-TW": "禮文島",
+    "ja": "礼文島",
+    "en": "Rebun Island"
+   },
+   "summary": {
+    "zh-TW": "日本最北端的島嶼之一，被稱為「花之浮島」，海拔很低的地方就能看到約 300 種高山植物。",
+    "ja": "日本最北の島の一つで「花の浮島」と呼ばれます。海抜の低い場所で約300種の高山植物が見られます。",
+    "en": "One of Japan's northernmost islands, called the 'floating island of flowers': around 300 kinds of alpine plants grow here close to sea level."
+   },
+   "history": {
+    "zh-TW": "禮文島緯度高、夏季涼爽且多強風，使原本只生長在高山的植物能在海邊的草原上開花。島上特有的禮文敦盛草極為稀少，受到法律嚴格保護。島的西海岸有澄海岬、地藏岩等斷崖景觀，隔海就是利尻島的利尻山。",
+    "ja": "礼文島は緯度が高く夏も涼しく風が強いため、本来は高山に咲く植物が海辺の草原で花を咲かせます。島固有のレブンアツモリソウは非常に珍しく、法律で厳しく守られています。西海岸には澄海岬や地蔵岩などの断崖があり、海の向こうには利尻山がそびえます。",
+    "en": "Its high latitude, cool summers and strong winds let plants that normally grow only high in the mountains bloom in seaside meadows. The island's own Rebun lady's slipper orchid is extremely rare and strictly protected by law. The west coast has cliffs such as Cape Sukai and Jizō Rock, with Mt. Rishiri rising across the water."
+   },
+   "tips": {
+    "zh-TW": "從稚內港搭渡輪約 2 小時；花季約 5 月下旬到 8 月，「桃岩展望台路線」是賞花的熱門步道。",
+    "ja": "稚内港からフェリーで約2時間。花の季節は5月下旬〜8月ごろで、「桃岩展望台コース」が人気です。",
+    "en": "The ferry from Wakkanai takes about 2 hours. Flowers bloom from late May to August; the Momoiwa Observatory trail is the classic walk."
+   },
+   "photos": [
+    {
+     "file": "地蔵岩 - panoramio (1).jpg",
+     "author": "Yobito KAYANUMA",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Japan, Hokkaido - Rishirisan 2016 1.jpg",
+     "author": "Emmanuel Eragne from Tokyo, Japan",
+     "license": "CC BY 2.0"
+    },
+    {
+     "file": "澄海岬 - panoramio.jpg",
+     "author": "Yobito KAYANUMA",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Trillium camschatcense Ker Gawl., Bot. Mag. 22 t. 855 (1805) (48028228522).jpg",
+     "author": "sunoochi from Sapporo, Hokkaido, Japan",
+     "license": "CC BY 2.0"
+    }
+   ],
+   "panorama": {
+    "file": "Rebun Island Banner.jpg",
+    "author": "Ka23 13",
+    "license": "CC BY-SA 4.0",
+    "width": 8192,
+    "height": 1172
+   },
+   "wiki": {
+    "ja": "礼文島",
+    "en": "Rebun Island",
+    "zh": "禮文島"
+   }
+  },
+  {
+   "id": "wakkanai-dome",
+   "region": "dohoku",
+   "category": "landmark",
+   "coords": [
+    141.68044,
+    45.42022
+   ],
+   "elevation": 0.0,
+   "camera": {
+    "heading": 300,
+    "pitch": -28,
+    "range": 800
+   },
+   "name": {
+    "zh-TW": "稚內港北防波堤穹頂",
+    "ja": "稚内港北防波堤ドーム",
+    "en": "Wakkanai North Breakwater Dome"
+   },
+   "summary": {
+    "zh-TW": "由 70 根圓柱撐起、長約 427 公尺的半拱形防波堤，外觀如古羅馬建築，是稚內的代表地標。",
+    "ja": "70本の円柱が支える長さ約427メートルの半アーチ形の防波堤。古代ローマの建築のような姿で、稚内を代表するランドマークです。",
+    "en": "A 427-m half-arched breakwater held up by 70 columns — it looks like something from ancient Rome and is Wakkanai's best-known landmark."
+   },
+   "history": {
+    "zh-TW": "穹頂建於 1931 至 1936 年，當時稚內與樺太（今俄羅斯薩哈林）的大泊之間有定期航線「稚泊航路」，為了保護往來碼頭與鐵路的旅客免受強風巨浪而建。戰後航線停駛，穹頂一度老朽，1978 至 1980 年間全面修復，現為北海道遺產。",
+    "ja": "ドームは1931年から1936年にかけて建設されました。当時は稚内と樺太（現在のロシア・サハリン）の大泊を結ぶ「稚泊航路」があり、桟橋と鉄道を行き来する乗客を強い風と波から守るために造られました。戦後に航路はなくなり、老朽化したドームは1978〜80年に全面改修され、いまは北海道遺産になっています。",
+    "en": "Built between 1931 and 1936, the dome sheltered passengers walking between the trains and the ferry pier from wind and waves, when the Wakkanai–Ōdomari line linked the town to Karafuto (now Sakhalin, Russia). The route ended after the war; the ageing dome was fully restored in 1978–80 and is now a Hokkaido Heritage site."
+   },
+   "tips": {
+    "zh-TW": "就在 JR 稚內站附近，步行約 5～10 分鐘；晚上有點燈。",
+    "ja": "JR稚内駅から徒歩5〜10分ほど。夜はライトアップされます。",
+    "en": "About a 5–10 minute walk from JR Wakkanai Station; it is lit up at night."
+   },
+   "photos": [
+    {
+     "file": "Wakkanai Breakwater.jpg",
+     "author": "Drivephotographer",
+     "license": "CC0"
+    },
+    {
+     "file": "Wakkanai dome2.JPG",
+     "author": "Tatsuya Sakai",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Wakkanai dome1.JPG",
+     "author": "Tatsuya Sakai",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "防波堤ドーム-01.JPG",
+     "author": "Captain76",
+     "license": "Public domain"
+    }
+   ],
+   "wiki": {
+    "ja": "北防波堤ドーム",
+    "en": "North Breakwater Dome"
    }
   },
   {
@@ -1336,6 +2271,312 @@
     "zh": "網走市"
    },
    "buildings": "abashiri"
+  },
+  {
+   "id": "lake-kussharo",
+   "region": "doto",
+   "category": "lake",
+   "coords": [
+    144.34,
+    43.63
+   ],
+   "elevation": 121.0,
+   "camera": {
+    "heading": 300,
+    "pitch": -18,
+    "range": 12000
+   },
+   "name": {
+    "zh-TW": "屈斜路湖",
+    "ja": "屈斜路湖",
+    "en": "Lake Kussharo"
+   },
+   "summary": {
+    "zh-TW": "日本最大的破火山口湖，湖畔各處湧出溫泉；在「砂湯」挖開沙灘就能泡溫泉，冬季有天鵝飛來。",
+    "ja": "日本最大のカルデラ湖。湖畔のあちこちで温泉が湧き、「砂湯」では砂浜を掘ると温泉が出てきます。冬にはハクチョウが飛来します。",
+    "en": "Japan's largest caldera lake, with hot springs bubbling up all around its shore — dig into the beach at Sunayu and you have your own bath. Whooper swans winter here."
+   },
+   "history": {
+    "zh-TW": "屈斜路破火山口是日本最大的破火山口之一，湖中有中島，湖東側的硫磺山（愛奴語稱為阿托薩努普里，意為「裸露的山」）至今仍噴著白煙。冬天湖面結冰後會隆起成一道道冰脊，稱為「御神渡」。",
+    "ja": "屈斜路カルデラは日本最大級のカルデラで、湖には中島が浮かび、東側の硫黄山（アイヌ語でアトサヌプリ＝裸の山）はいまも白い噴気を上げています。冬に湖が凍ると、氷が盛り上がって筋になる「御神渡り」が見られます。",
+    "en": "The Kussharo caldera is one of Japan's largest; Nakajima island sits in the lake, and to the east Mt. Iō (Atosanupuri, 'naked mountain' in Ainu) still steams. When the lake freezes, pressure ridges called 'omiwatari' push up across the ice."
+   },
+   "tips": {
+    "zh-TW": "砂湯、和琴半島的露天溫泉都可免費使用；冬季在砂湯能近距離看到天鵝。",
+    "ja": "砂湯や和琴半島の露天風呂は無料で利用できます。冬の砂湯ではハクチョウを間近に見られます。",
+    "en": "The open-air baths at Sunayu and on the Wakoto Peninsula are free. In winter you can see the swans up close at Sunayu."
+   },
+   "photos": [
+    {
+     "file": "Kussharoko lake 屈斜路湖の朝 (3535209093).jpg",
+     "author": "Yamaguchi Yoshiaki from Japan",
+     "license": "CC BY-SA 2.0"
+    },
+    {
+     "file": "和琴半島 和琴温泉（Wakoto） - panoramio.jpg",
+     "author": "pakku",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Kussharoko Teshikaga Hokkaido Japan03n.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Kussharo, Teshikaga, Kawakami District, Hokkaido Prefecture 088-3341, Japan - panoramio.jpg",
+     "author": "松岡博文",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "屈斜路湖",
+    "en": "Lake Kussharo",
+    "zh": "屈斜路湖"
+   }
+  },
+  {
+   "id": "cape-nosappu",
+   "region": "doto",
+   "category": "cape",
+   "coords": [
+    145.81628,
+    43.38506
+   ],
+   "elevation": 10.0,
+   "camera": {
+    "heading": 80,
+    "pitch": -20,
+    "range": 1600
+   },
+   "name": {
+    "zh-TW": "納沙布岬",
+    "ja": "納沙布岬",
+    "en": "Cape Nosappu"
+   },
+   "summary": {
+    "zh-TW": "根室半島前端、日本本土最東端的岬角，是全日本最早看到日出的地方之一，海上可望見齒舞群島。",
+    "ja": "根室半島の先端にある日本本土最東端の岬。日本で最も早く日の出が見られる場所の一つで、沖には歯舞群島が見えます。",
+    "en": "The tip of the Nemuro Peninsula and the easternmost point of Japan's main islands — one of the first places in the country to see the sunrise, with the Habomai Islands visible offshore."
+   },
+   "history": {
+    "zh-TW": "岬上的納沙布岬燈塔建於 1872 年，是北海道最古老的燈塔。岬角外約 3.7 公里處就是齒舞群島的貝殼島；包含齒舞群島在內的四島日本稱為「北方領土」，二戰結束後由蘇聯、現由俄羅斯實際控制，岬上設有相關的資料館與紀念設施。",
+    "ja": "岬の納沙布岬灯台は1872年に建てられた北海道最古の灯台です。沖合約3.7キロには歯舞群島の貝殻島があります。歯舞群島を含む四島は日本で「北方領土」と呼ばれ、終戦後にソ連、現在はロシアが実効支配しており、岬には関連の資料館や記念施設があります。",
+    "en": "The Nosappu lighthouse, built in 1872, is Hokkaido's oldest. Kaigara Island in the Habomai group lies just 3.7 km offshore. Japan calls these and three other islands the 'Northern Territories'; they were occupied by the Soviet Union at the end of WWII and are administered by Russia today. Museums and memorials about them stand on the cape."
+   },
+   "tips": {
+    "zh-TW": "夏季常有海霧；日出時間比東京早約 1 小時，清晨前往記得保暖。",
+    "ja": "夏は海霧が出やすいです。日の出は東京より1時間近く早いので、早朝は防寒を。",
+    "en": "Sea fog is common in summer. Sunrise comes nearly an hour earlier than in Tokyo — dress warmly if you go at dawn."
+   },
+   "photos": [
+    {
+     "file": "Nosappu.jpg",
+     "author": "FoxyStranger Kawasaki",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "CapeNosappu.jpg",
+     "author": "Douglas P. Perkins",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Sunset Cape Nosappu, 2006.jpg",
+     "author": "夢の散歩",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Stranding ship at Nossapu cape.JPG",
+     "author": "Captain76",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "納沙布岬",
+    "en": "Cape Nosappu",
+    "zh": "納沙布岬"
+   }
+  },
+  {
+   "id": "notsuke",
+   "region": "doto",
+   "category": "nature",
+   "coords": [
+    145.32626,
+    43.58106
+   ],
+   "elevation": 1.0,
+   "camera": {
+    "heading": 30,
+    "pitch": -20,
+    "range": 9000
+   },
+   "name": {
+    "zh-TW": "野付半島・椴原",
+    "ja": "野付半島・トドワラ",
+    "en": "Notsuke Peninsula & Todowara"
+   },
+   "summary": {
+    "zh-TW": "向鄂霍次克海延伸約 26 公里、日本最大的沙嘴，盡頭的「椴原」是一片枯木林，景象如世界盡頭。",
+    "ja": "オホーツク海へ約26キロ延びる日本最大の砂嘴。先端の「トドワラ」には立ち枯れの木々が残り、この世の果てのような景色が広がります。",
+    "en": "Japan's largest sandspit, curving about 26 km into the Sea of Okhotsk; at its end, Todowara's dead trees create an end-of-the-world landscape."
+   },
+   "history": {
+    "zh-TW": "野付半島由沿岸流帶來的沙礫堆積而成。地盤下沉與海水侵入讓原本的椴松林逐漸枯死，形成「椴原（トドワラ）」，附近的橡樹林也變成「楢原（ナラワラ）」。野付半島與野付灣已登錄為拉姆薩國際重要濕地，灣內可見用帆船「打瀨舟」捕撈北海縞蝦的傳統漁法。",
+    "ja": "野付半島は沿岸流が運んだ砂や礫が積もってできました。地盤沈下と海水の浸入でトドマツの林が枯れて「トドワラ」に、ミズナラの林は「ナラワラ」になりました。野付半島・野付湾はラムサール条約湿地に登録され、湾内では帆船「打瀬舟」で北海シマエビをとる伝統漁が見られます。",
+    "en": "The spit was built up from sand and gravel carried by coastal currents. Subsidence and seawater killed the Sakhalin fir forest, leaving 'Todowara' (fir field), while oak woods became 'Narawara'. The peninsula and Notsuke Bay are a Ramsar wetland, where shrimp are still caught from 'utase-bune' sailing boats."
+   },
+   "tips": {
+    "zh-TW": "從野付半島自然中心步行約 30 分鐘可到椴原；這裡常見蝦夷鹿，夏季原生花園盛開。",
+    "ja": "野付半島ネイチャーセンターからトドワラまでは徒歩約30分。エゾシカがよく現れ、夏は原生花園が見ごろです。",
+    "en": "Todowara is about a 30-minute walk from the Notsuke Peninsula Nature Centre. Ezo deer are common, and the wildflowers bloom in summer."
+   },
+   "photos": [
+    {
+     "file": "トドワラ - panoramio.jpg",
+     "author": "shinohal",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "CAPE RYUJIN.JPG",
+     "author": "Highten31",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "野付半島 - panoramio (2).jpg",
+     "author": "yuukokukirei",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Hokkaido Sika Deer 367811745.jpg",
+     "author": "(c) Tim, some rights reserved (CC BY)",
+     "license": "CC BY 4.0"
+    }
+   ],
+   "wiki": {
+    "ja": "野付半島",
+    "en": "Notsuke Peninsula",
+    "zh": "野付半島"
+   }
+  },
+  {
+   "id": "taushubetsu",
+   "region": "doto",
+   "category": "history",
+   "coords": [
+    143.1883,
+    43.4164
+   ],
+   "elevation": 520.0,
+   "camera": {
+    "heading": 330,
+    "pitch": -24,
+    "range": 1300
+   },
+   "name": {
+    "zh-TW": "陶修別川橋梁",
+    "ja": "タウシュベツ川橋梁",
+    "en": "Taushubetsu River Bridge"
+   },
+   "summary": {
+    "zh-TW": "廢線鐵道留下的混凝土拱橋，隨著糠平湖水位升降而出現或沉入湖中，被稱為「幻之橋」。",
+    "ja": "廃線になった鉄道のコンクリートアーチ橋。糠平湖の水位によって現れたり湖に沈んだりすることから「幻の橋」と呼ばれます。",
+    "en": "A concrete arch bridge from an abandoned railway that appears and disappears with the water level of Lake Nukabira — the 'phantom bridge'."
+   },
+   "history": {
+    "zh-TW": "橋梁建於 1930 年代，是舊國鐵士幌線的一部分。1955 年興建糠平水庫時鐵路改道，舊橋被留在人工湖中。湖水通常在冬春水位低時露出橋身，夏秋則逐漸沒入水中。長年凍融使橋體日益崩壞，隨時可能消失；士幌線的混凝土拱橋群已列入北海道遺產。",
+    "ja": "橋は1930年代に旧国鉄士幌線の一部として造られました。1955年に糠平ダムができると線路は付け替えられ、古い橋はダム湖に残されました。水位の低い冬から春に姿を現し、夏から秋には湖に沈んでいきます。凍結と融解の繰り返しで崩壊が進み、いつ消えてもおかしくありません。士幌線のコンクリートアーチ橋梁群は北海道遺産です。",
+    "en": "Built in the 1930s on the old JNR Shihoro Line, the bridge was abandoned when the line was rerouted for the Nukabira Dam in 1955. It usually emerges when the reservoir is low in winter and spring and sinks again in summer and autumn. Freeze-thaw cycles are crumbling it, and it could vanish at any time. The Shihoro Line's concrete arch bridges are a Hokkaido Heritage site."
+   },
+   "tips": {
+    "zh-TW": "通往橋邊的林道需要許可，可參加當地導覽團；也可從國道旁的展望台隔湖眺望。",
+    "ja": "橋のそばへ行く林道は許可制なので、地元のガイドツアーを利用しましょう。国道沿いの展望台から湖越しに眺めることもできます。",
+    "en": "The forest road to the bridge needs a permit, so join a local guided tour — or view it across the lake from the observation deck by the highway."
+   },
+   "photos": [
+    {
+     "file": "Nukabiragensenkyo, Kamishihoro, Kato District, Hokkaido Prefecture 080-1403, Japan - panoramio.jpg",
+     "author": "mtkhr",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Hokkaido-(Japanese National Railway Shihoro line) Taushubetsu River Bridge -m.jpg",
+     "author": "上士幌町",
+     "license": "CC BY 4.0"
+    },
+    {
+     "file": "Taushubetsu-bridge.jpg",
+     "author": "Chatama",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "80年の時 - panoramio.jpg",
+     "author": "pakku",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "タウシュベツ川橋梁"
+   }
+  },
+  {
+   "id": "lake-notoro",
+   "region": "doto",
+   "category": "flower",
+   "coords": [
+    144.1115,
+    44.0138
+   ],
+   "elevation": 4.5,
+   "camera": {
+    "heading": 0,
+    "pitch": -24,
+    "range": 2600
+   },
+   "name": {
+    "zh-TW": "能取湖 珊瑚草群落",
+    "ja": "能取湖のサンゴ草群落",
+    "en": "Lake Notoro Coral Grass"
+   },
+   "summary": {
+    "zh-TW": "網走附近與鄂霍次克海相連的潟湖，每年 9 月湖畔卯原內的珊瑚草（厚岸草）轉為鮮紅，湖岸如鋪上紅地毯。",
+    "ja": "網走近くのオホーツク海とつながる潟湖。毎年9月、湖畔の卯原内ではサンゴ草（アッケシソウ）が真っ赤に色づき、湖岸が赤いじゅうたんのようになります。",
+    "en": "A lagoon near Abashiri open to the Sea of Okhotsk. Every September the coral grass (glasswort) at Ubaranai on its shore turns bright red, like a crimson carpet."
+   },
+   "history": {
+    "zh-TW": "珊瑚草的日文正式名稱「厚岸草」來自最早發現它的道東厚岸湖。它生長在海水滲入的鹽濕地，夏天是綠色、秋天轉紅。卯原內是日本規模最大的群落之一，一帶屬於網走國定公園。",
+    "ja": "サンゴ草の和名「アッケシソウ」は、最初に見つかった道東の厚岸湖にちなみます。海水の入る塩湿地に生え、夏は緑、秋に赤く色づきます。卯原内は日本有数の大群落で、一帯は網走国定公園に含まれます。",
+    "en": "Its Japanese name, Akkeshi-sō, comes from Lake Akkeshi in eastern Hokkaido, where it was first found. It grows in salt marshes reached by seawater, green in summer and red in autumn. Ubaranai has one of the largest colonies in Japan, within Abashiri Quasi-National Park."
+   },
+   "tips": {
+    "zh-TW": "最佳觀賞期約 9 月中下旬；群落旁有木棧道，請勿踏入濕地。",
+    "ja": "見ごろは9月中旬〜下旬ごろ。群落のそばに木道があるので、湿地には入らないようにしましょう。",
+    "en": "Best from mid to late September. Stay on the boardwalk beside the colony and keep off the marsh."
+   },
+   "photos": [
+    {
+     "file": "Salicornia europaea-hokkaido-japan.jpg",
+     "author": "melvil",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Salicornia europaea-hokkaido-japan.jpg",
+     "author": "melvil",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Ubaranai1.jpg",
+     "author": "pino",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Ubaranai2.jpg",
+     "author": "pino",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "能取湖"
+   }
   }
  ]
 }

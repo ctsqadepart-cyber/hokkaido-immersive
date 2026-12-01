@@ -84,6 +84,8 @@
   "panoError":     {"zh-TW": "環景照片載入失敗，請稍後再試。", "ja": "パノラマ写真を読み込めませんでした。しばらくしてから再度お試しください。", "en": "The panorama could not be loaded. Please try again later."},
   "panoHint":       {"zh-TW": "拖曳環顧四周", "ja": "ドラッグで見回す", "en": "Drag to look around"},
   "cat_lake":       {"zh-TW": "湖泊", "ja": "湖", "en": "Lake"},
+  "cat_zoo":        {"zh-TW": "動物園", "ja": "動物園", "en": "Zoo"},
+  "cat_church":     {"zh-TW": "修道院・教堂", "ja": "修道院・教会", "en": "Monastery / Church"},
   "cat_cape":       {"zh-TW": "岬角", "ja": "岬", "en": "Cape"},
   "cat_flower":     {"zh-TW": "花田", "ja": "花畑", "en": "Flower fields"},
   "cat_gusuku":     {"zh-TW": "城跡（御城）", "ja": "グスク", "en": "Gusuku castle"},

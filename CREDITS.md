@@ -44,6 +44,27 @@
 | 登別溫泉・地獄谷 | [Noboribetsu_jigoku.jpg](https://commons.wikimedia.org/wiki/File:Noboribetsu_jigoku.jpg) | メルビル | CC BY-SA 3.0 |
 | 登別溫泉・地獄谷 | [Noboribetu／登別地獄谷_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:Noboribetu%EF%BC%8F%E7%99%BB%E5%88%A5%E5%9C%B0%E7%8D%84%E8%B0%B7_-_panoramio.jpg) | T DMY | CC BY 3.0 |
 | 登別溫泉・地獄谷 | [Oyunuma_Pond,_Noboribetsu_Onsen,_Hokkaido,_April_2023_01.jpg](https://commons.wikimedia.org/wiki/File:Oyunuma_Pond%2C_Noboribetsu_Onsen%2C_Hokkaido%2C_April_2023_01.jpg) | Calistemon | CC BY-SA 4.0 |
+| 札幌藻岩山夜景 | [藻岩山展望台_(moiwa_Mountain)_-_panoramio_(2).jpg](https://commons.wikimedia.org/wiki/File:%E8%97%BB%E5%B2%A9%E5%B1%B1%E5%B1%95%E6%9C%9B%E5%8F%B0_%28moiwa_Mountain%29_-_panoramio_%282%29.jpg) | t-konno | CC BY-SA 3.0 |
+| 札幌藻岩山夜景 | [藻岩山展望台(moiwa_Mountain)_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%E8%97%BB%E5%B2%A9%E5%B1%B1%E5%B1%95%E6%9C%9B%E5%8F%B0%28moiwa_Mountain%29_-_panoramio.jpg) | t-konno | CC BY-SA 3.0 |
+| 札幌藻岩山夜景 | [Japan_Sapporo_Mt.Moiwa_0052.jpg](https://commons.wikimedia.org/wiki/File:Japan_Sapporo_Mt.Moiwa_0052.jpg) | Ermell | CC BY-SA 4.0 |
+| 札幌藻岩山夜景 | [Sapporo_Mt_Moiwa_Observation_(184517457).jpeg](https://commons.wikimedia.org/wiki/File:Sapporo_Mt_Moiwa_Observation_%28184517457%29.jpeg) | Sorah Fukumori | CC BY 3.0 |
+| 札幌藻岩山夜景 | [藻岩山展望台_(moiwa_Mountain)_-_panoramio_(1).jpg（環景）](https://commons.wikimedia.org/wiki/File:%E8%97%BB%E5%B2%A9%E5%B1%B1%E5%B1%95%E6%9C%9B%E5%8F%B0_%28moiwa_Mountain%29_-_panoramio_%281%29.jpg) | t-konno | CC BY-SA 3.0 |
+| 支笏湖 | [Lake_Shikotsu_Mt_Fuppushi01bs4272.jpg](https://commons.wikimedia.org/wiki/File:Lake_Shikotsu_Mt_Fuppushi01bs4272.jpg) | 663highland | CC BY 2.5 |
+| 支笏湖 | [Mount_Tarumae.jpg](https://commons.wikimedia.org/wiki/File:Mount_Tarumae.jpg) | The original uploader was Kunchan at English Wikipedia. | CC BY-SA 3.0 |
+| 支笏湖 | [20181107_Shikotsuko_6294_(48437034162).jpg](https://commons.wikimedia.org/wiki/File:20181107_Shikotsuko_6294_%2848437034162%29.jpg) | Ray Swi-hymn from Sijhih-Taipei, Taiwan | CC BY-SA 2.0 |
+| 支笏湖 | [支笏湖_-_panoramio_-_t-konno.jpg](https://commons.wikimedia.org/wiki/File:%E6%94%AF%E7%AC%8F%E6%B9%96_-_panoramio_-_t-konno.jpg) | t-konno | CC BY-SA 3.0 |
+| 羊蹄山與二世谷 | [Yotei-zan-from-hirafu.jpg](https://commons.wikimedia.org/wiki/File:Yotei-zan-from-hirafu.jpg) | Oga from ja, the copyright holder of this work, hereby publishes it under the fo | CC BY-SA 3.0 |
+| 羊蹄山與二世谷 | [Mount_Yotei_from_Mount_Shiribetsu.jpg](https://commons.wikimedia.org/wiki/File:Mount_Yotei_from_Mount_Shiribetsu.jpg) | Alpsdake | CC BY-SA 3.0 |
+| 羊蹄山與二世谷 | [羊蹄山_(17411740943).jpg](https://commons.wikimedia.org/wiki/File:%E7%BE%8A%E8%B9%84%E5%B1%B1_%2817411740943%29.jpg) | daita saru | CC BY 2.0 |
+| 羊蹄山與二世谷 | [20181105_Fukidashi_4675_(48428800696).jpg](https://commons.wikimedia.org/wiki/File:20181105_Fukidashi_4675_%2848428800696%29.jpg) | Ray Swi-hymn from Sijhih-Taipei, Taiwan | CC BY-SA 2.0 |
+| 烏波波伊（民族共生象徵空間） | [Shiraoi-upopoy_36.jpg](https://commons.wikimedia.org/wiki/File:Shiraoi-upopoy_36.jpg) | Higa4 | CC0 |
+| 烏波波伊（民族共生象徵空間） | [Lake_Poroto_seen_from_National_Ainu_Museum.jpg](https://commons.wikimedia.org/wiki/File:Lake_Poroto_seen_from_National_Ainu_Museum.jpg) | 掬茶 | CC BY-SA 4.0 |
+| 烏波波伊（民族共生象徵空間） | [Cotton_garment_in_National_Ainu_Museum.jpg](https://commons.wikimedia.org/wiki/File:Cotton_garment_in_National_Ainu_Museum.jpg) | 掬茶 | CC BY-SA 4.0 |
+| 烏波波伊（民族共生象徵空間） | [Shiraoi-upopoy_42.jpg](https://commons.wikimedia.org/wiki/File:Shiraoi-upopoy_42.jpg) | Higa4 | CC0 |
+| 襟裳岬 | [2013-09-08_Cape_Erimo.jpg](https://commons.wikimedia.org/wiki/File:2013-09-08_Cape_Erimo.jpg) | A_CUVE | CC BY-SA 2.0 |
+| 襟裳岬 | [Erimo_misaki_01.JPG](https://commons.wikimedia.org/wiki/File:Erimo_misaki_01.JPG) | Captain76 | Public domain |
+| 襟裳岬 | [CAPE_ERIMO_LIGHTHOUSE.JPG](https://commons.wikimedia.org/wiki/File:CAPE_ERIMO_LIGHTHOUSE.JPG) | Highten31 | CC BY-SA 3.0 |
+| 襟裳岬 | [01襟裳で牛を衛る自衛隊IMG_6616.jpg](https://commons.wikimedia.org/wiki/File:01%E8%A5%9F%E8%A3%B3%E3%81%A7%E7%89%9B%E3%82%92%E8%A1%9B%E3%82%8B%E8%87%AA%E8%A1%9B%E9%9A%8AIMG_6616.jpg) | Kireinakokoro | CC BY-SA 4.0 |
 | 函館山夜景 | [2017-04-28_View_from_Mount_Hakodate_at_night.jpg](https://commons.wikimedia.org/wiki/File:2017-04-28_View_from_Mount_Hakodate_at_night.jpg) | Perry Li | CC BY-SA 2.0 |
 | 函館山夜景 | [View_from_Mount_Hakodate_Japan02bs.jpg](https://commons.wikimedia.org/wiki/File:View_from_Mount_Hakodate_Japan02bs.jpg) | 663highland | CC BY 2.5 |
 | 函館山夜景 | [Hakodate-Yama_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:Hakodate-Yama_-_panoramio.jpg) | usui.mobile | CC BY-SA 3.0 |
@@ -64,6 +85,26 @@
 | 松前城 | [松前城のお堀（_Matsumae_Castle）_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E5%89%8D%E5%9F%8E%E3%81%AE%E3%81%8A%E5%A0%80%EF%BC%88_Matsumae_Castle%EF%BC%89_-_panoramio.jpg) | pakku | CC BY 3.0 |
 | 松前城 | [血脈桜。「移り紅」（うつりべに）の様子。.jpg](https://commons.wikimedia.org/wiki/File:%E8%A1%80%E8%84%88%E6%A1%9C%E3%80%82%E3%80%8C%E7%A7%BB%E3%82%8A%E7%B4%85%E3%80%8D%EF%BC%88%E3%81%86%E3%81%A4%E3%82%8A%E3%81%B9%E3%81%AB%EF%BC%89%E3%81%AE%E6%A7%98%E5%AD%90%E3%80%82.jpg) | ほなみよしえ | CC BY-SA 4.0 |
 | 松前城 | [さくらにかすむ城_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%E3%81%95%E3%81%8F%E3%82%89%E3%81%AB%E3%81%8B%E3%81%99%E3%82%80%E5%9F%8E_-_panoramio.jpg) | pakku | CC BY 3.0 |
+| 立待岬 | [立待岬の風景20210723-IMG_5203.jpg](https://commons.wikimedia.org/wiki/File:%E7%AB%8B%E5%BE%85%E5%B2%AC%E3%81%AE%E9%A2%A8%E6%99%AF20210723-IMG_5203.jpg) | くろふね | CC BY 4.0 |
+| 立待岬 | [CapeTachimachiView1.JPG](https://commons.wikimedia.org/wiki/File:CapeTachimachiView1.JPG) | Ippukucho | CC BY 3.0 |
+| 立待岬 | [立待岬の風景20210723-IMG_5190.jpg](https://commons.wikimedia.org/wiki/File:%E7%AB%8B%E5%BE%85%E5%B2%AC%E3%81%AE%E9%A2%A8%E6%99%AF20210723-IMG_5190.jpg) | くろふね | CC BY 4.0 |
+| 立待岬 | [CapeTachimachiView2.JPG](https://commons.wikimedia.org/wiki/File:CapeTachimachiView2.JPG) | Ippukucho | CC BY 3.0 |
+| 湯之川溫泉 | [Yunokawa_Onsen_Hakodate_Hokkaido_Japan14n.jpg](https://commons.wikimedia.org/wiki/File:Yunokawa_Onsen_Hakodate_Hokkaido_Japan14n.jpg) | 663highland | CC BY 2.5 |
+| 湯之川溫泉 | [Japanese_monkey_of_Hakodate_Tropical_Botanical_Garden.B.JPG](https://commons.wikimedia.org/wiki/File:Japanese_monkey_of_Hakodate_Tropical_Botanical_Garden.B.JPG) | Sakaori (talk) | CC BY 3.0 |
+| 湯之川溫泉 | [Yunokawa_Onsen_Hakodate_Hokkaido_Japan02n.jpg](https://commons.wikimedia.org/wiki/File:Yunokawa_Onsen_Hakodate_Hokkaido_Japan02n.jpg) | 663highland | CC BY 2.5 |
+| 湯之川溫泉 | [函館海灘_Beach_of_Hakodate_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%E5%87%BD%E9%A4%A8%E6%B5%B7%E7%81%98_Beach_of_Hakodate_-_panoramio.jpg) | lienyuan lee | CC BY 3.0 |
+| 惠山 | [Mt_ESAN_3.JPG](https://commons.wikimedia.org/wiki/File:Mt_ESAN_3.JPG) | Highten31 | CC BY-SA 3.0 |
+| 惠山 | [恵山岬_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%E6%81%B5%E5%B1%B1%E5%B2%AC_-_panoramio.jpg) | Yobito KAYANUMA | CC BY-SA 3.0 |
+| 惠山 | [御崎町_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%E5%BE%A1%E5%B4%8E%E7%94%BA_-_panoramio.jpg) | Yobito KAYANUMA | CC BY-SA 3.0 |
+| 惠山 | [Natowa_Esan_(Michinoeki)_2.JPG](https://commons.wikimedia.org/wiki/File:Natowa_Esan_%28Michinoeki%29_2.JPG) | Route275 | CC BY 3.0 |
+| 燈塔聖母特拉普派修道院 | [トラピストゲート_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%E3%83%88%E3%83%A9%E3%83%94%E3%82%B9%E3%83%88%E3%82%B2%E3%83%BC%E3%83%88_-_panoramio.jpg) | pakku | CC BY 3.0 |
+| 燈塔聖母特拉普派修道院 | [Tobetsu_Trappist_Monastery.JPG](https://commons.wikimedia.org/wiki/File:Tobetsu_Trappist_Monastery.JPG) | DrTerraKhan | CC BY-SA 3.0 |
+| 燈塔聖母特拉普派修道院 | [Approach_to_the_Tobetsu_Trappist_Monastery_in_snow_20260214c.jpg](https://commons.wikimedia.org/wiki/File:Approach_to_the_Tobetsu_Trappist_Monastery_in_snow_20260214c.jpg) | 掬茶 | CC BY-SA 4.0 |
+| 燈塔聖母特拉普派修道院 | [Cherry_blossoms_and_the_Gate_of_Entrance_of_Tobetsu_Trappist_Monastery.JPG](https://commons.wikimedia.org/wiki/File:Cherry_blossoms_and_the_Gate_of_Entrance_of_Tobetsu_Trappist_Monastery.JPG) | DrTerraKhan | CC BY-SA 3.0 |
+| 奧尻島 | [Nabetsuru_iwa_2011.JPG](https://commons.wikimedia.org/wiki/File:Nabetsuru_iwa_2011.JPG) | Soica2001 (talk) | Public domain |
+| 奧尻島 | [Cape_Inaho_lighthouse.JPG](https://commons.wikimedia.org/wiki/File:Cape_Inaho_lighthouse.JPG) | Soica2001 (talk) | Public domain |
+| 奧尻島 | [Nagahama_coast_2011.JPG](https://commons.wikimedia.org/wiki/File:Nagahama_coast_2011.JPG) | Soica2001 (talk) | Public domain |
+| 奧尻島 | [Okushiri_Horonai_Dodo39.JPG](https://commons.wikimedia.org/wiki/File:Okushiri_Horonai_Dodo39.JPG) | Soica2001 (talk) | Public domain |
 | 富良野 富田農場 | [ファーム富田（Farm_Tomita）_-_panoramio_(4).jpg](https://commons.wikimedia.org/wiki/File:%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E5%AF%8C%E7%94%B0%EF%BC%88Farm_Tomita%EF%BC%89_-_panoramio_%284%29.jpg) | t-konno | CC BY-SA 3.0 |
 | 富良野 富田農場 | [Furano_富良野_-_panoramio_(1).jpg](https://commons.wikimedia.org/wiki/File:Furano_%E5%AF%8C%E8%89%AF%E9%87%8E_-_panoramio_%281%29.jpg) | lienyuan lee | CC BY 3.0 |
 | 富良野 富田農場 | [Nakafurano_中富良野_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:Nakafurano_%E4%B8%AD%E5%AF%8C%E8%89%AF%E9%87%8E_-_panoramio.jpg) | lienyuan lee | CC BY 3.0 |
@@ -86,6 +127,27 @@
 | 利尻島（利尻富士） | [利尻富士からの眺め_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%E5%88%A9%E5%B0%BB%E5%AF%8C%E5%A3%AB%E3%81%8B%E3%82%89%E3%81%AE%E7%9C%BA%E3%82%81_-_panoramio.jpg) | okiebi | CC BY-SA 3.0 |
 | 利尻島（利尻富士） | [Mount_Rishiri_rocks_(52357475919).jpg](https://commons.wikimedia.org/wiki/File:Mount_Rishiri_rocks_%2852357475919%29.jpg) | Raita Futo from Tokyo, Japan | CC BY 2.0 |
 | 利尻島（利尻富士） | [130727_Himenuma_Rishiri_Island_Hokkaido_Japan01s3.jpg](https://commons.wikimedia.org/wiki/File:130727_Himenuma_Rishiri_Island_Hokkaido_Japan01s3.jpg) | 663highland | CC BY-SA 4.0 |
+| 旭山動物園 | [旭山動物園‐ホッキョクグマ1_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%E6%97%AD%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92%E2%80%90%E3%83%9B%E3%83%83%E3%82%AD%E3%83%A7%E3%82%AF%E3%82%B0%E3%83%9E1_-_panoramio.jpg) | senryuto | CC BY 3.0 |
+| 旭山動物園 | [旭山動物園_(2310667970).jpg](https://commons.wikimedia.org/wiki/File:%E6%97%AD%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92_%282310667970%29.jpg) | Yamaguchi Yoshiaki from Japan | CC BY-SA 2.0 |
+| 旭山動物園 | [旭山動物園‐アザラシ_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%E6%97%AD%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92%E2%80%90%E3%82%A2%E3%82%B6%E3%83%A9%E3%82%B7_-_panoramio.jpg) | senryuto | CC BY 3.0 |
+| 旭山動物園 | [旭山動物園‐ペンギン5_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%E6%97%AD%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92%E2%80%90%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B35_-_panoramio.jpg) | senryuto | CC BY 3.0 |
+| 美瑛 四季彩之丘 | [展望花畑_四季彩の丘.jpg](https://commons.wikimedia.org/wiki/File:%E5%B1%95%E6%9C%9B%E8%8A%B1%E7%95%91_%E5%9B%9B%E5%AD%A3%E5%BD%A9%E3%81%AE%E4%B8%98.jpg) | T-konno | CC BY-SA 4.0 |
+| 美瑛 四季彩之丘 | [Hokkaido_-_Biei,_四季彩の丘_july_2007_(940778573).jpg](https://commons.wikimedia.org/wiki/File:Hokkaido_-_Biei%2C_%E5%9B%9B%E5%AD%A3%E5%BD%A9%E3%81%AE%E4%B8%98_july_2007_%28940778573%29.jpg) | yoppy from Kawasaki, Kanagawa, Japan | CC BY 2.0 |
+| 美瑛 四季彩之丘 | [Shikisai-no-oka_2.jpg](https://commons.wikimedia.org/wiki/File:Shikisai-no-oka_2.jpg) | lumoplank | CC0 |
+| 美瑛 四季彩之丘 | [140726_Shikisai-no-oka_Biei_Hokkaido_Japan01n.jpg](https://commons.wikimedia.org/wiki/File:140726_Shikisai-no-oka_Biei_Hokkaido_Japan01n.jpg) | 663highland | CC BY 2.5 |
+| 層雲峽 | [銀河瀑布_Gin_Ga_no_Taki_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%E9%8A%80%E6%B2%B3%E7%80%91%E5%B8%83_Gin_Ga_no_Taki_-_panoramio.jpg) | lienyuan lee | CC BY 3.0 |
+| 層雲峽 | [銀河之瀧_Gin_Ga_Falls_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%E9%8A%80%E6%B2%B3%E4%B9%8B%E7%80%A7_Gin_Ga_Falls_-_panoramio.jpg) | lienyuan lee | CC BY 3.0 |
+| 層雲峽 | [Kurodake,_Daisetsuzan_Volcanic_Group_-_Kurodake6052.jpg](https://commons.wikimedia.org/wiki/File:Kurodake%2C_Daisetsuzan_Volcanic_Group_-_Kurodake6052.jpg) | lumoplank | CC0 |
+| 層雲峽 | [秋函（Autumn_in_valley）_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%E7%A7%8B%E5%87%BD%EF%BC%88Autumn_in_valley%EF%BC%89_-_panoramio.jpg) | pakku | CC BY 3.0 |
+| 禮文島 | [地蔵岩_-_panoramio_(1).jpg](https://commons.wikimedia.org/wiki/File:%E5%9C%B0%E8%94%B5%E5%B2%A9_-_panoramio_%281%29.jpg) | Yobito KAYANUMA | CC BY-SA 3.0 |
+| 禮文島 | [Japan,_Hokkaido_-_Rishirisan_2016_1.jpg](https://commons.wikimedia.org/wiki/File:Japan%2C_Hokkaido_-_Rishirisan_2016_1.jpg) | Emmanuel Eragne from Tokyo, Japan | CC BY 2.0 |
+| 禮文島 | [澄海岬_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%E6%BE%84%E6%B5%B7%E5%B2%AC_-_panoramio.jpg) | Yobito KAYANUMA | CC BY-SA 3.0 |
+| 禮文島 | [Trillium_camschatcense_Ker_Gawl.,_Bot._Mag._22_t._855_(1805)_(48028228522).jpg](https://commons.wikimedia.org/wiki/File:Trillium_camschatcense_Ker_Gawl.%2C_Bot._Mag._22_t._855_%281805%29_%2848028228522%29.jpg) | sunoochi from Sapporo, Hokkaido, Japan | CC BY 2.0 |
+| 禮文島 | [Rebun_Island_Banner.jpg（環景）](https://commons.wikimedia.org/wiki/File:Rebun_Island_Banner.jpg) | Ka23 13 | CC BY-SA 4.0 |
+| 稚內港北防波堤穹頂 | [Wakkanai_Breakwater.jpg](https://commons.wikimedia.org/wiki/File:Wakkanai_Breakwater.jpg) | Drivephotographer | CC0 |
+| 稚內港北防波堤穹頂 | [Wakkanai_dome2.JPG](https://commons.wikimedia.org/wiki/File:Wakkanai_dome2.JPG) | Tatsuya Sakai | CC BY-SA 3.0 |
+| 稚內港北防波堤穹頂 | [Wakkanai_dome1.JPG](https://commons.wikimedia.org/wiki/File:Wakkanai_dome1.JPG) | Tatsuya Sakai | CC BY-SA 3.0 |
+| 稚內港北防波堤穹頂 | [防波堤ドーム-01.JPG](https://commons.wikimedia.org/wiki/File:%E9%98%B2%E6%B3%A2%E5%A0%A4%E3%83%89%E3%83%BC%E3%83%A0-01.JPG) | Captain76 | Public domain |
 | 知床五湖 | [140829_At_Shiretoko_Goko_Lakes_Hokkaido_Japan02n.jpg](https://commons.wikimedia.org/wiki/File:140829_At_Shiretoko_Goko_Lakes_Hokkaido_Japan02n.jpg) | 663highland | CC BY 2.5 |
 | 知床五湖 | [140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan04s3.jpg](https://commons.wikimedia.org/wiki/File:140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan04s3.jpg) | 663highland | CC BY 2.5 |
 | 知床五湖 | [140829_At_Shiretoko_Goko_Lakes_Hokkaido_Japan09s3.jpg](https://commons.wikimedia.org/wiki/File:140829_At_Shiretoko_Goko_Lakes_Hokkaido_Japan09s3.jpg) | 663highland | CC BY 2.5 |
@@ -109,5 +171,25 @@
 | 網走 鄂霍次克海流冰 | [130713_Abashiri_Prison_Museum_Abashiri_Hokkaido_Japan08n.jpg](https://commons.wikimedia.org/wiki/File:130713_Abashiri_Prison_Museum_Abashiri_Hokkaido_Japan08n.jpg) | 663highland | CC BY 2.5 |
 | 網走 鄂霍次克海流冰 | [Abashiri_Michinoeki05.JPG](https://commons.wikimedia.org/wiki/File:Abashiri_Michinoeki05.JPG) | 221.20 (talk) | Public domain |
 | 網走 鄂霍次克海流冰 | [Abashiri01.JPG（環景）](https://commons.wikimedia.org/wiki/File:Abashiri01.JPG) | 221.20 (talk) | Public domain |
+| 屈斜路湖 | [Kussharoko_lake_屈斜路湖の朝_(3535209093).jpg](https://commons.wikimedia.org/wiki/File:Kussharoko_lake_%E5%B1%88%E6%96%9C%E8%B7%AF%E6%B9%96%E3%81%AE%E6%9C%9D_%283535209093%29.jpg) | Yamaguchi Yoshiaki from Japan | CC BY-SA 2.0 |
+| 屈斜路湖 | [和琴半島_和琴温泉（Wakoto）_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%E5%92%8C%E7%90%B4%E5%8D%8A%E5%B3%B6_%E5%92%8C%E7%90%B4%E6%B8%A9%E6%B3%89%EF%BC%88Wakoto%EF%BC%89_-_panoramio.jpg) | pakku | CC BY 3.0 |
+| 屈斜路湖 | [Kussharoko_Teshikaga_Hokkaido_Japan03n.jpg](https://commons.wikimedia.org/wiki/File:Kussharoko_Teshikaga_Hokkaido_Japan03n.jpg) | 663highland | CC BY 2.5 |
+| 屈斜路湖 | [Kussharo,_Teshikaga,_Kawakami_District,_Hokkaido_Prefecture_088-3341,_Japan_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:Kussharo%2C_Teshikaga%2C_Kawakami_District%2C_Hokkaido_Prefecture_088-3341%2C_Japan_-_panoramio.jpg) | 松岡博文 | CC BY 3.0 |
+| 納沙布岬 | [Nosappu.jpg](https://commons.wikimedia.org/wiki/File:Nosappu.jpg) | FoxyStranger Kawasaki | CC BY-SA 3.0 |
+| 納沙布岬 | [CapeNosappu.jpg](https://commons.wikimedia.org/wiki/File:CapeNosappu.jpg) | Douglas P. Perkins | CC BY 3.0 |
+| 納沙布岬 | [Sunset_Cape_Nosappu,_2006.jpg](https://commons.wikimedia.org/wiki/File:Sunset_Cape_Nosappu%2C_2006.jpg) | 夢の散歩 | CC BY-SA 3.0 |
+| 納沙布岬 | [Stranding_ship_at_Nossapu_cape.JPG](https://commons.wikimedia.org/wiki/File:Stranding_ship_at_Nossapu_cape.JPG) | Captain76 | CC BY-SA 3.0 |
+| 野付半島・椴原 | [トドワラ_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%E3%83%88%E3%83%89%E3%83%AF%E3%83%A9_-_panoramio.jpg) | shinohal | CC BY-SA 3.0 |
+| 野付半島・椴原 | [CAPE_RYUJIN.JPG](https://commons.wikimedia.org/wiki/File:CAPE_RYUJIN.JPG) | Highten31 | CC BY-SA 3.0 |
+| 野付半島・椴原 | [野付半島_-_panoramio_(2).jpg](https://commons.wikimedia.org/wiki/File:%E9%87%8E%E4%BB%98%E5%8D%8A%E5%B3%B6_-_panoramio_%282%29.jpg) | yuukokukirei | CC BY 3.0 |
+| 野付半島・椴原 | [Hokkaido_Sika_Deer_367811745.jpg](https://commons.wikimedia.org/wiki/File:Hokkaido_Sika_Deer_367811745.jpg) | (c) Tim, some rights reserved (CC BY) | CC BY 4.0 |
+| 陶修別川橋梁 | [Nukabiragensenkyo,_Kamishihoro,_Kato_District,_Hokkaido_Prefecture_080-1403,_Japan_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:Nukabiragensenkyo%2C_Kamishihoro%2C_Kato_District%2C_Hokkaido_Prefecture_080-1403%2C_Japan_-_panoramio.jpg) | mtkhr | CC BY 3.0 |
+| 陶修別川橋梁 | [Hokkaido-(Japanese_National_Railway_Shihoro_line)_Taushubetsu_River_Bridge_-m.jpg](https://commons.wikimedia.org/wiki/File:Hokkaido-%28Japanese_National_Railway_Shihoro_line%29_Taushubetsu_River_Bridge_-m.jpg) | 上士幌町 | CC BY 4.0 |
+| 陶修別川橋梁 | [Taushubetsu-bridge.jpg](https://commons.wikimedia.org/wiki/File:Taushubetsu-bridge.jpg) | Chatama | CC BY-SA 3.0 |
+| 陶修別川橋梁 | [80年の時_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:80%E5%B9%B4%E3%81%AE%E6%99%82_-_panoramio.jpg) | pakku | CC BY 3.0 |
+| 能取湖 珊瑚草群落 | [Salicornia_europaea-hokkaido-japan.jpg](https://commons.wikimedia.org/wiki/File:Salicornia_europaea-hokkaido-japan.jpg) | melvil | CC BY-SA 4.0 |
+| 能取湖 珊瑚草群落 | [Salicornia_europaea-hokkaido-japan.jpg](https://commons.wikimedia.org/wiki/File:Salicornia_europaea-hokkaido-japan.jpg) | melvil | CC BY-SA 4.0 |
+| 能取湖 珊瑚草群落 | [Ubaranai1.jpg](https://commons.wikimedia.org/wiki/File:Ubaranai1.jpg) | pino | CC BY-SA 3.0 |
+| 能取湖 珊瑚草群落 | [Ubaranai2.jpg](https://commons.wikimedia.org/wiki/File:Ubaranai2.jpg) | pino | CC BY-SA 3.0 |
 
 「附近的實景照片」為即時從 Commons 查詢，每張照片的作者與授權顯示在照片說明中。

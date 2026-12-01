@@ -4,55 +4,183 @@
    "id": "doo",
    "color": "#ff9f43",
    "cruiseAltitude": 1600,
-   "stops": ["otaru-canal", "kamui-misaki", "sapporo-odori", "lake-toya", "noboribetsu"],
-   "name": {"zh-TW": "道央：札幌・小樽與溫泉", "ja": "道央：札幌・小樽と温泉", "en": "Dōō: Sapporo, Otaru & Hot Springs"},
-   "description": {"zh-TW": "從小樽運河與積丹藍的神威岬出發，回到札幌大通公園，再南下洞爺湖與登別地獄谷。", "ja": "小樽運河と積丹ブルーの神威岬から札幌・大通公園へ。さらに南の洞爺湖と登別地獄谷へ。", "en": "From Otaru Canal and the 'Shakotan Blue' of Cape Kamui to Sapporo's Ōdōri Park, then south to Lake Tōya and Noboribetsu's Hell Valley."},
-   "duration": {"zh-TW": "建議 2～3 天", "ja": "目安 2〜3日", "en": "2–3 days"}
+   "stops": [
+    "otaru-canal",
+    "kamui-misaki",
+    "yotei-niseko",
+    "sapporo-odori",
+    "moiwa",
+    "lake-shikotsu",
+    "lake-toya",
+    "noboribetsu",
+    "upopoy"
+   ],
+   "name": {
+    "zh-TW": "道央：札幌・小樽與溫泉",
+    "ja": "道央：札幌・小樽と温泉",
+    "en": "Dōō: Sapporo, Otaru & Hot Springs"
+   },
+   "description": {
+    "zh-TW": "從小樽運河與積丹神威岬出發，經羊蹄山回到札幌大通公園與藻岩山，再南下支笏湖、洞爺湖、登別地獄谷，最後到白老的烏波波伊認識愛奴文化。",
+    "ja": "小樽運河と積丹・神威岬から羊蹄山を経て札幌の大通公園と藻岩山へ。さらに支笏湖、洞爺湖、登別地獄谷を巡り、最後は白老のウポポイでアイヌ文化に触れます。",
+    "en": "From Otaru Canal and Cape Kamui past Mt. Yōtei to Sapporo's Ōdōri Park and Mt. Moiwa, then south via Lakes Shikotsu and Tōya and Noboribetsu's Hell Valley to Upopoy, the national Ainu museum in Shiraoi."
+   },
+   "duration": {
+    "zh-TW": "建議 3～4 天",
+    "ja": "目安 3〜4日",
+    "en": "3–4 days"
+   }
   },
   {
    "id": "donan",
    "color": "#c8a2ff",
    "cruiseAltitude": 1400,
-   "stops": ["goryokaku", "motomachi", "hakodate-yama", "onuma", "matsumae"],
-   "name": {"zh-TW": "道南：函館與開港歷史", "ja": "道南：函館と開港の歴史", "en": "Dōnan: Hakodate & Its Open-Port History"},
-   "description": {"zh-TW": "星形要塞五稜郭、異國情調的元町坡道、函館山百萬夜景，再到大沼與日本最後建成的日式城郭松前城。", "ja": "星形の要塞・五稜郭、異国情緒の元町の坂、函館山の夜景を巡り、大沼と最後の日本式城郭・松前城へ。", "en": "Star-shaped Goryōkaku, the foreign-flavoured slopes of Motomachi, the night view from Mt. Hakodate, then Ōnuma and Matsumae, Japan's last traditional castle."},
-   "duration": {"zh-TW": "建議 2 天", "ja": "目安 2日", "en": "2 days"}
+   "stops": [
+    "goryokaku",
+    "motomachi",
+    "hakodate-yama",
+    "tachimachi",
+    "yunokawa",
+    "esan",
+    "onuma",
+    "trappist",
+    "matsumae"
+   ],
+   "name": {
+    "zh-TW": "道南：函館與開港歷史",
+    "ja": "道南：函館と開港の歴史",
+    "en": "Dōnan: Hakodate & Its Open-Port History"
+   },
+   "description": {
+    "zh-TW": "五稜郭、元町坡道、函館山與立待岬，在湯之川溫泉住一晚後前往惠山與大沼，再經特拉普派修道院抵達日本最後建成的日式城郭松前城。",
+    "ja": "五稜郭、元町の坂、函館山と立待岬を巡り、湯の川温泉に泊まって恵山と大沼へ。トラピスト修道院を経て、最後の日本式城郭・松前城まで。",
+    "en": "Goryōkaku, the Motomachi slopes, Mt. Hakodate and Cape Tachimachi, a night at Yunokawa Onsen, then Mt. Esan and Ōnuma, the Trappist monastery and finally Matsumae, Japan's last traditional castle."
+   },
+   "duration": {
+    "zh-TW": "建議 3 天",
+    "ja": "目安 3日",
+    "en": "3 days"
+   }
   },
   {
    "id": "dohoku",
    "color": "#a29bfe",
    "cruiseAltitude": 3000,
-   "stops": ["farm-tomita", "aoiike", "asahidake", "soya-misaki", "rishiri"],
-   "name": {"zh-TW": "道北：花田、大雪山到日本最北端", "ja": "道北：花畑・大雪山・日本最北端", "en": "Dōhoku: Flower Fields, Daisetsuzan & Japan's Northern Tip"},
-   "description": {"zh-TW": "富良野的薰衣草田、美瑛青池、北海道最高峰旭岳，一路北上到宗谷岬與海上的利尻富士。", "ja": "富良野のラベンダー畑、美瑛の青い池、北海道最高峰の旭岳を経て、宗谷岬と海に浮かぶ利尻富士へ。", "en": "Furano's lavender, Biei's Blue Pond and Asahidake, Hokkaido's highest peak, then north to Cape Sōya and Rishiri, the 'Fuji of the sea'."},
-   "duration": {"zh-TW": "建議 3 天", "ja": "目安 3日", "en": "3 days"}
+   "stops": [
+    "shikisai-no-oka",
+    "farm-tomita",
+    "aoiike",
+    "asahiyama-zoo",
+    "asahidake",
+    "sounkyo",
+    "wakkanai-dome",
+    "soya-misaki",
+    "rishiri",
+    "rebun"
+   ],
+   "name": {
+    "zh-TW": "道北：花田、大雪山到日本最北端",
+    "ja": "道北：花畑・大雪山・日本最北端",
+    "en": "Dōhoku: Flower Fields, Daisetsuzan & Japan's Northern Tip"
+   },
+   "description": {
+    "zh-TW": "美瑛四季彩之丘、富良野薰衣草田與青池，經旭山動物園、旭岳與層雲峽，一路北上稚內與宗谷岬，最後渡海到利尻島與禮文島。",
+    "ja": "美瑛の四季彩の丘、富良野のラベンダー畑と青い池から、旭山動物園、旭岳、層雲峡を経て稚内・宗谷岬へ。最後は海を渡って利尻島と礼文島へ。",
+    "en": "Biei's Shikisai-no-Oka, Furano's lavender and the Blue Pond, then Asahiyama Zoo, Asahidake and Sōunkyō, north to Wakkanai and Cape Sōya, and across the sea to Rishiri and Rebun."
+   },
+   "duration": {
+    "zh-TW": "建議 4～5 天",
+    "ja": "目安 4〜5日",
+    "en": "4–5 days"
+   }
   },
   {
    "id": "doto",
    "color": "#1dd1a1",
    "cruiseAltitude": 2200,
-   "stops": ["kushiro-shitsugen", "lake-akan", "lake-mashu", "shiretoko", "abashiri"],
-   "name": {"zh-TW": "道東：濕原、火山湖與知床", "ja": "道東：湿原・カルデラ湖・知床", "en": "Dōtō: Wetlands, Caldera Lakes & Shiretoko"},
-   "description": {"zh-TW": "從丹頂鶴棲息的釧路濕原出發，經阿寒湖與摩周湖，抵達世界遺產知床，最後到流冰之町網走。", "ja": "タンチョウの釧路湿原から阿寒湖、摩周湖を経て世界遺産・知床へ。最後は流氷の町・網走へ。", "en": "From Kushiro Marsh, home of the red-crowned crane, past Lakes Akan and Mashū to World Heritage Shiretoko and the drift-ice town of Abashiri."},
-   "duration": {"zh-TW": "建議 3 天", "ja": "目安 3日", "en": "3 days"}
+   "stops": [
+    "taushubetsu",
+    "kushiro-shitsugen",
+    "lake-akan",
+    "lake-mashu",
+    "lake-kussharo",
+    "cape-nosappu",
+    "notsuke",
+    "shiretoko",
+    "abashiri",
+    "lake-notoro"
+   ],
+   "name": {
+    "zh-TW": "道東：濕原、火山湖與知床",
+    "ja": "道東：湿原・カルデラ湖・知床",
+    "en": "Dōtō: Wetlands, Caldera Lakes & Shiretoko"
+   },
+   "description": {
+    "zh-TW": "從十勝的幻之橋出發，經釧路濕原、阿寒湖、摩周湖與屈斜路湖，東行到日本本土最東端的納沙布岬與野付半島，再北上知床、網走與能取湖。",
+    "ja": "十勝の「幻の橋」から釧路湿原、阿寒湖、摩周湖、屈斜路湖を経て、本土最東端の納沙布岬と野付半島へ。さらに知床、網走、能取湖へ北上します。",
+    "en": "From Tokachi's 'phantom bridge' through Kushiro Marsh and Lakes Akan, Mashū and Kussharo, east to Cape Nosappu and the Notsuke Peninsula, then north to Shiretoko, Abashiri and Lake Notoro."
+   },
+   "duration": {
+    "zh-TW": "建議 4～5 天",
+    "ja": "目安 4〜5日",
+    "en": "4–5 days"
+   }
   },
   {
    "id": "night",
    "color": "#feca57",
    "cruiseAltitude": 1500,
-   "stops": ["hakodate-yama", "otaru-canal", "sapporo-odori"],
-   "name": {"zh-TW": "北海道夜景之旅", "ja": "北海道の夜景めぐり", "en": "Hokkaido by Night"},
-   "description": {"zh-TW": "函館山的百萬夜景、瓦斯燈點亮的小樽運河、札幌電視塔與大通公園的燈光，建議搭配夜景模式。", "ja": "函館山の夜景、ガス灯がともる小樽運河、さっぽろテレビ塔と大通公園の灯り。夜景モードでどうぞ。", "en": "Mt. Hakodate's night view, gas-lit Otaru Canal and the lights of Sapporo TV Tower and Ōdōri Park — try it in night mode."},
-   "duration": {"zh-TW": "建議 2 天", "ja": "目安 2日", "en": "2 days"}
+   "stops": [
+    "hakodate-yama",
+    "otaru-canal",
+    "moiwa",
+    "sapporo-odori"
+   ],
+   "name": {
+    "zh-TW": "北海道夜景之旅",
+    "ja": "北海道の夜景めぐり",
+    "en": "Hokkaido by Night"
+   },
+   "description": {
+    "zh-TW": "函館山的百萬夜景、瓦斯燈點亮的小樽運河、藻岩山上俯瞰的札幌夜景與大通公園的燈光，建議搭配夜景模式。",
+    "ja": "函館山の夜景、ガス灯がともる小樽運河、藻岩山から見下ろす札幌の夜景と大通公園の灯り。夜景モードでどうぞ。",
+    "en": "Mt. Hakodate's night view, gas-lit Otaru Canal, Sapporo seen from Mt. Moiwa and the lights of Ōdōri Park — try it in night mode."
+   },
+   "duration": {
+    "zh-TW": "建議 2 天",
+    "ja": "目安 2日",
+    "en": "2 days"
+   }
   },
   {
    "id": "grand",
    "color": "#ff6b6b",
    "cruiseAltitude": 3500,
-   "stops": ["hakodate-yama", "lake-toya", "sapporo-odori", "aoiike", "asahidake", "soya-misaki", "shiretoko", "lake-mashu"],
-   "name": {"zh-TW": "北海道四區縱貫大旅行", "ja": "北海道4エリア縦断グランドツアー", "en": "Grand Tour of Hokkaido's Four Regions"},
-   "description": {"zh-TW": "從道南函館出發，經道央洞爺湖與札幌、道北美瑛與旭岳，北上宗谷岬，再橫越到道東的知床與摩周湖。", "ja": "道南・函館から、道央の洞爺湖と札幌、道北の美瑛と旭岳を経て宗谷岬へ。さらに道東の知床と摩周湖まで。", "en": "From Hakodate in Dōnan through Lake Tōya and Sapporo in Dōō, Biei and Asahidake in Dōhoku, up to Cape Sōya, then across to Shiretoko and Lake Mashū in Dōtō."},
-   "duration": {"zh-TW": "建議 7～10 天", "ja": "目安 7〜10日", "en": "7–10 days"}
+   "stops": [
+    "hakodate-yama",
+    "lake-toya",
+    "sapporo-odori",
+    "aoiike",
+    "asahidake",
+    "soya-misaki",
+    "shiretoko",
+    "lake-mashu"
+   ],
+   "name": {
+    "zh-TW": "北海道四區縱貫大旅行",
+    "ja": "北海道4エリア縦断グランドツアー",
+    "en": "Grand Tour of Hokkaido's Four Regions"
+   },
+   "description": {
+    "zh-TW": "從道南函館出發，經道央洞爺湖與札幌、道北美瑛與旭岳，北上宗谷岬，再橫越到道東的知床與摩周湖。",
+    "ja": "道南・函館から、道央の洞爺湖と札幌、道北の美瑛と旭岳を経て宗谷岬へ。さらに道東の知床と摩周湖まで。",
+    "en": "From Hakodate in Dōnan through Lake Tōya and Sapporo in Dōō, Biei and Asahidake in Dōhoku, up to Cape Sōya, then across to Shiretoko and Lake Mashū in Dōtō."
+   },
+   "duration": {
+    "zh-TW": "建議 7～10 天",
+    "ja": "目安 7〜10日",
+    "en": "7–10 days"
+   }
   }
  ]
 }

@@ -9,6 +9,8 @@ import { bus } from './util.js';
 /** 各類別的圖示與顏色 */
 export const CATEGORY_STYLE = {
   lake:      { icon: '💧', color: '#48dbfb' },
+  zoo:       { icon: '🐻', color: '#ff9f43' },
+  church:    { icon: '⛪', color: '#dfe6e9' },
   cape:      { icon: '🧭', color: '#54a0ff' },
   flower:    { icon: '💜', color: '#a29bfe' },
   gusuku:    { icon: '🏯', color: '#e17055' },
