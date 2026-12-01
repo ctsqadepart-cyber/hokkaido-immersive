@@ -1,0 +1,102 @@
+[
+ {
+  "id": "sapporo",
+  "bbox": [
+   141.342,
+   43.056,
+   141.364,
+   43.066
+  ],
+  "file": "data/buildings/sapporo.json"
+ },
+ {
+  "id": "otaru",
+  "bbox": [
+   140.994,
+   43.193,
+   141.006,
+   43.203
+  ],
+  "file": "data/buildings/otaru.json"
+ },
+ {
+  "id": "toya",
+  "bbox": [
+   140.808,
+   42.56,
+   140.825,
+   42.569
+  ],
+  "file": "data/buildings/toya.json"
+ },
+ {
+  "id": "noboribetsu",
+  "bbox": [
+   141.139,
+   42.492,
+   141.15,
+   42.5
+  ],
+  "file": "data/buildings/noboribetsu.json"
+ },
+ {
+  "id": "hakodate",
+  "bbox": [
+   140.706,
+   41.76,
+   140.729,
+   41.773
+  ],
+  "file": "data/buildings/hakodate.json"
+ },
+ {
+  "id": "goryokaku",
+  "bbox": [
+   140.75,
+   41.792,
+   140.765,
+   41.802
+  ],
+  "file": "data/buildings/goryokaku.json"
+ },
+ {
+  "id": "matsumae",
+  "bbox": [
+   140.102,
+   41.425,
+   140.113,
+   41.434
+  ],
+  "file": "data/buildings/matsumae.json"
+ },
+ {
+  "id": "akan",
+  "bbox": [
+   144.085,
+   43.43,
+   144.099,
+   43.438
+  ],
+  "file": "data/buildings/akan.json"
+ },
+ {
+  "id": "abashiri",
+  "bbox": [
+   144.26,
+   44.013,
+   144.282,
+   44.026
+  ],
+  "file": "data/buildings/abashiri.json"
+ },
+ {
+  "id": "wakkanai",
+  "bbox": [
+   141.93,
+   45.517,
+   141.942,
+   45.525
+  ],
+  "file": "data/buildings/wakkanai.json"
+ }
+]

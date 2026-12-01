@@ -1,0 +1,1341 @@
+{
+ "regions": [
+  {
+   "id": "doo",
+   "name": {
+    "zh-TW": "道央",
+    "ja": "道央",
+    "en": "Dōō (Central)"
+   }
+  },
+  {
+   "id": "donan",
+   "name": {
+    "zh-TW": "道南",
+    "ja": "道南",
+    "en": "Dōnan (South)"
+   }
+  },
+  {
+   "id": "dohoku",
+   "name": {
+    "zh-TW": "道北",
+    "ja": "道北",
+    "en": "Dōhoku (North)"
+   }
+  },
+  {
+   "id": "doto",
+   "name": {
+    "zh-TW": "道東",
+    "ja": "道東",
+    "en": "Dōtō (East)"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "sapporo-odori",
+   "region": "doo",
+   "category": "park",
+   "coords": [
+    141.351,
+    43.0605
+   ],
+   "elevation": 21.4,
+   "camera": {
+    "heading": 250,
+    "pitch": -28,
+    "range": 1300
+   },
+   "name": {
+    "zh-TW": "札幌大通公園・電視塔",
+    "ja": "札幌 大通公園・さっぽろテレビ塔",
+    "en": "Sapporo: Ōdōri Park & TV Tower"
+   },
+   "summary": {
+    "zh-TW": "橫貫札幌市中心約 1.5 公里的帶狀公園，東端的電視塔是城市地標，冬季在此舉辦札幌雪祭。",
+    "ja": "札幌の中心を東西約1.5キロにわたって貫く公園。東端のテレビ塔は街のシンボルで、冬はさっぽろ雪まつりの会場になります。",
+    "en": "A 1.5-km park running through central Sapporo, with the TV Tower at its east end — and the stage for the Sapporo Snow Festival each winter."
+   },
+   "history": {
+    "zh-TW": "大通公園原是 1871 年開拓使規劃棋盤式街道時設置的防火帶，將北側的官廳街與南側的住商區隔開。1950 年當地學生在此堆了六座雪像，成為札幌雪祭的起點，如今每年 2 月吸引約兩百萬人次。札幌電視塔於 1957 年完工，高約 147 公尺。附近的札幌市時計台建於 1878 年，原為札幌農學校的演武場。",
+    "ja": "大通公園は1871年、開拓使が碁盤の目の街を計画した際に設けた火防線で、北側の官庁街と南側の住宅・商業地を分けていました。1950年に地元の学生が6基の雪像を作ったのが、さっぽろ雪まつりの始まりで、今では毎年2月に約200万人が訪れます。さっぽろテレビ塔は1957年完成、高さ約147メートル。近くの札幌市時計台は1878年に札幌農学校の演武場として建てられました。",
+    "en": "Ōdōri Park began in 1871 as a firebreak in the Colonisation Commission's grid plan, separating government offices to the north from homes and shops to the south. In 1950 local students built six snow statues here — the start of the Sapporo Snow Festival, which now draws about two million visitors each February. The 147-m TV Tower was completed in 1957, and the nearby Clock Tower was built in 1878 as the drill hall of Sapporo Agricultural College."
+   },
+   "tips": {
+    "zh-TW": "雪祭在 2 月上旬舉行；夏季有啤酒花園，冬季有白色燈樹節。",
+    "ja": "雪まつりは2月上旬。夏はビアガーデン、冬はホワイトイルミネーションが開かれます。",
+    "en": "The Snow Festival is held in early February; summer brings a beer garden and winter the White Illumination."
+   },
+   "photos": [
+    {
+     "file": "Odori Park (15982613668).jpg",
+     "author": "redlegsfan21",
+     "license": "CC BY-SA 2.0"
+    },
+    {
+     "file": "Sapporo television tower 01.jpg",
+     "author": "欅 (Keyaki)",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Sapporo White illumination 30th - panoramio.jpg",
+     "author": "t-konno",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "大通公園（Odori Park） - panoramio (3).jpg",
+     "author": "t-konno",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "大通公園",
+    "en": "Odori Park",
+    "zh": "大通公園"
+   },
+   "buildings": "sapporo"
+  },
+  {
+   "id": "otaru-canal",
+   "region": "doo",
+   "category": "townscape",
+   "coords": [
+    141.00167,
+    43.19972
+   ],
+   "elevation": 1.4,
+   "camera": {
+    "heading": 220,
+    "pitch": -30,
+    "range": 650
+   },
+   "name": {
+    "zh-TW": "小樽運河",
+    "ja": "小樽運河",
+    "en": "Otaru Canal"
+   },
+   "summary": {
+    "zh-TW": "石造倉庫沿著運河排列，傍晚亮起煤氣燈，是北海道最具浪漫氣氛的港町風景。",
+    "ja": "石造りの倉庫が運河沿いに並び、夕暮れにはガス灯がともる、北海道屈指のロマンチックな港町の風景です。",
+    "en": "Stone warehouses line the canal and gas lamps glow at dusk — Hokkaido's most romantic port-town scene."
+   },
+   "history": {
+    "zh-TW": "小樽運河於 1923 年完工，用來讓駁船把貨物從外海的大船運到岸邊倉庫，小樽也因此成為北海道的經濟中心之一。隨著港灣設施現代化，運河逐漸失去功能；1970～80 年代市民發起保存運動，最終一半填為道路、一半保留並整備成散步道，1986 年完成現在的樣貌。",
+    "ja": "小樽運河は1923年に完成し、沖の大型船から艀（はしけ）で荷物を倉庫へ運ぶために使われ、小樽は北海道経済の中心の一つとして栄えました。港の近代化で運河は役目を終えましたが、1970〜80年代に市民の保存運動が起こり、半分を道路として埋め立て、残りを散策路として整備し、1986年に今の姿になりました。",
+    "en": "Completed in 1923, the canal let barges carry cargo from ships offshore to the warehouses, making Otaru one of Hokkaido's economic centres. Modern port facilities made it obsolete, but a citizens' preservation movement in the 1970s and '80s won a compromise: half was filled in for a road and half kept as a promenade, completed in its current form in 1986."
+   },
+   "tips": {
+    "zh-TW": "2 月的「小樽雪燈之路」在運河上點滿燭光；堺町通有許多玻璃與音樂盒店。",
+    "ja": "2月の「小樽雪あかりの路」では運河にキャンドルがともります。堺町通りにはガラスやオルゴールの店が並びます。",
+    "en": "In February the Snow Light Path festival fills the canal with candles. Sakaimachi street is lined with glass and music-box shops."
+   },
+   "photos": [
+    {
+     "file": "Otaru Hokkaido Japan.jpg",
+     "author": "Flickr user: Chi ing",
+     "license": "CC BY 2.0"
+    },
+    {
+     "file": "小樽雪あかりの路（Otaru Snow Light Path Festival） - panoramio.jpg",
+     "author": "t-konno",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Otaru Canal 20090804.jpg",
+     "author": "Shift",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Otaru Canal02s3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    }
+   ],
+   "wiki": {
+    "ja": "小樽運河",
+    "zh": "小樽運河"
+   },
+   "buildings": "otaru"
+  },
+  {
+   "id": "kamui-misaki",
+   "region": "doo",
+   "category": "cape",
+   "coords": [
+    140.34721,
+    43.33329
+   ],
+   "elevation": 55.6,
+   "camera": {
+    "heading": 300,
+    "pitch": -20,
+    "range": 1500
+   },
+   "name": {
+    "zh-TW": "積丹 神威岬",
+    "ja": "積丹 神威岬",
+    "en": "Cape Kamui, Shakotan"
+   },
+   "summary": {
+    "zh-TW": "沿著陡峭稜線的步道走到岬尖，四周是被稱為「積丹藍」的湛藍大海與神威岩。",
+    "ja": "険しい尾根に沿った遊歩道で岬の先端へ。周りには「積丹ブルー」と呼ばれる青い海と神威岩が広がります。",
+    "en": "A ridge-top trail to the tip of the cape, surrounded by the deep 'Shakotan Blue' sea and the pillar of Kamui Rock."
+   },
+   "history": {
+    "zh-TW": "神威岬在愛奴語中意指「神之岬」，相傳與源義經和愛奴少女查蓮卡的悲戀傳說有關。江戶時代這裡曾禁止女性進入，直到 1855 年才解禁。岬尖約 770 公尺的「查蓮卡小徑」沿著稜線延伸，屬於二世古積丹小樽海岸國定公園。",
+    "ja": "神威岬の「カムイ」はアイヌ語で「神」を意味し、源義経とアイヌの娘チャレンカの悲恋伝説が伝わります。江戸時代には女人禁制の地で、1855年にようやく解かれました。先端まで約770メートルの「チャレンカの小道」が尾根伝いに続き、ニセコ積丹小樽海岸国定公園に含まれます。",
+    "en": "'Kamui' means 'god' in Ainu, and the cape is linked to the legend of the tragic love between Minamoto no Yoshitsune and the Ainu girl Charenka. Women were barred from the cape in the Edo period until 1855. The 770-m 'Charenka Path' follows the ridge to the tip, within Niseko-Shakotan-Otaru Kaigan Quasi-National Park."
+   },
+   "tips": {
+    "zh-TW": "強風時步道會關閉；夏季的海膽丼是積丹名物。",
+    "ja": "強風時は遊歩道が閉鎖されます。夏のウニ丼は積丹の名物です。",
+    "en": "The trail closes in strong winds. Summer sea-urchin rice bowls are Shakotan's famous treat."
+   },
+   "photos": [
+    {
+     "file": "130823 Cape Kamui Shakotan Hokkaido Japan08s3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Cape Kamui 20260626 110246.jpg",
+     "author": "ZKang123",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "神威岬2(kamuimisaki) - panoramio.jpg",
+     "author": "kazuya.m",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "130823 Cape Kamui Shakotan Hokkaido Japan06s3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    }
+   ],
+   "wiki": {
+    "ja": "神威岬",
+    "en": "Cape Kamui",
+    "zh": "神威岬"
+   }
+  },
+  {
+   "id": "lake-toya",
+   "region": "doo",
+   "category": "lake",
+   "coords": [
+    140.83,
+    42.565
+   ],
+   "elevation": 86.4,
+   "camera": {
+    "heading": 320,
+    "pitch": -22,
+    "range": 6500
+   },
+   "name": {
+    "zh-TW": "洞爺湖與昭和新山",
+    "ja": "洞爺湖と昭和新山",
+    "en": "Lake Tōya & Shōwa-shinzan"
+   },
+   "summary": {
+    "zh-TW": "約 11 萬年前火山噴發形成的破火山口湖，冬季不結冰；湖畔旁是二戰期間從麥田中隆起的昭和新山。",
+    "ja": "約11万年前の噴火でできたカルデラ湖で、冬も凍りません。湖のそばには戦時中に麦畑から生まれた昭和新山があります。",
+    "en": "A caldera lake formed by an eruption some 110,000 years ago that never freezes, beside Shōwa-shinzan, a volcano that rose out of a wheat field during the war."
+   },
+   "history": {
+    "zh-TW": "洞爺湖中央有中島，周邊仍有活躍的有珠山。1943 至 1945 年間，有珠山東麓的麥田不斷隆起，形成高約 400 公尺的昭和新山，當地郵局局長三松正夫詳細記錄了這個過程，該山後來被指定為特別天然紀念物。2008 年八大工業國高峰會在此舉行；這一帶也是洞爺湖有珠山世界地質公園。",
+    "ja": "洞爺湖の中央には中島が浮かび、周辺には今も活動する有珠山があります。1943年から1945年にかけて有珠山の東麓の麦畑が隆起し続けて昭和新山が生まれ、地元の郵便局長・三松正夫がその過程を詳細に記録しました。昭和新山は特別天然記念物です。2008年には北海道洞爺湖サミットが開かれ、一帯は洞爺湖有珠山ユネスコ世界ジオパークに認定されています。",
+    "en": "Nakajima island sits in the middle of the lake, and the active volcano Mt. Usu rises nearby. Between 1943 and 1945 a wheat field at the foot of Usu kept rising until it became Shōwa-shinzan; the local postmaster Mimatsu Masao recorded the process in detail, and the peak is now a Special Natural Monument. The 2008 G8 summit was held here, and the area is the Tōya-Usu UNESCO Global Geopark."
+   },
+   "tips": {
+    "zh-TW": "4 月下旬到 10 月每晚有湖上煙火；點「展望台視角」可飛到昭和新山。",
+    "ja": "4月下旬〜10月は毎晩湖上で花火が上がります。「展望台から見る」で昭和新山へ。",
+    "en": "Fireworks light up the lake every night from late April to October. Tap 'Viewpoint' to fly to Shōwa-shinzan."
+   },
+   "photos": [
+    {
+     "file": "130922 Lake Toya Toyako Hokkaido Japan03s3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Toyako Lake 洞爺湖 - panoramio.jpg",
+     "author": "lienyuan lee",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "130922 Showa-shinzan Sobetsu Hokkaido Japan01s3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "130922 Toyako Onsen Toyako Hokkaido Japan04bs.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    }
+   ],
+   "panorama": {
+    "file": "From Shōwa-shinzan (35924431674).jpg",
+    "author": "Hiroshi Nakai",
+    "license": "CC BY 2.0",
+    "width": 11775,
+    "height": 3019
+   },
+   "viewpoint": {
+    "coords": [
+     140.86444,
+     42.5425
+    ],
+    "elevation": 391.2
+   },
+   "wiki": {
+    "ja": "洞爺湖",
+    "en": "Lake Tōya",
+    "zh": "洞爺湖"
+   },
+   "buildings": "toya"
+  },
+  {
+   "id": "noboribetsu",
+   "region": "doo",
+   "category": "onsen",
+   "coords": [
+    141.14867,
+    42.49753
+   ],
+   "elevation": 207.4,
+   "camera": {
+    "heading": 60,
+    "pitch": -30,
+    "range": 900
+   },
+   "name": {
+    "zh-TW": "登別溫泉・地獄谷",
+    "ja": "登別温泉・地獄谷",
+    "en": "Noboribetsu Onsen & Jigokudani"
+   },
+   "summary": {
+    "zh-TW": "直徑約 450 公尺的爆裂火口不斷冒出蒸氣，是北海道最具代表性的溫泉鄉，泉質種類豐富。",
+    "ja": "直径約450メートルの爆裂火口から噴気が立ちのぼる、北海道を代表する温泉地。多彩な泉質が湧きます。",
+    "en": "A 450-m explosion crater steaming with vents — Hokkaido's best-known hot-spring town, with an unusual variety of spring types."
+   },
+   "history": {
+    "zh-TW": "地獄谷是約一萬年前火山活動形成的爆裂火口，谷內遍布噴氣孔與溫泉湧出口，形似地獄而得名。登別溫泉每天湧出大量溫泉水，並有多種不同泉質，自明治時代起發展為療養溫泉地。溫泉街各處可見鬼的雕像，被視為守護神。",
+    "ja": "地獄谷は約1万年前の火山活動でできた爆裂火口で、谷じゅうに噴気孔や湯の湧き出し口があり、その様子から「地獄」と名付けられました。登別温泉は毎日大量の湯が湧き、泉質の種類も豊富で、明治時代から湯治場として発展しました。温泉街のあちこちに守り神の鬼の像が立っています。",
+    "en": "Jigokudani ('Hell Valley') is an explosion crater formed by volcanic activity about 10,000 years ago, its floor dotted with steaming vents and springs. Noboribetsu produces huge volumes of hot water of many different types and has been a spa town since the Meiji era. Demon statues, seen as guardians, stand all around town."
+   },
+   "tips": {
+    "zh-TW": "散步道可通往大湯沼與天然足湯；夏季有「地獄祭」。",
+    "ja": "遊歩道は大湯沼や天然の足湯へ続きます。夏は「地獄まつり」が開かれます。",
+    "en": "Trails lead on to Ōyunuma pond and a natural foot bath. The 'Hell Festival' is held in summer."
+   },
+   "photos": [
+    {
+     "file": "131102 Noboribetsu Onsen Hokkaido Japan04s3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Noboribetsu jigoku.jpg",
+     "author": "メルビル",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Noboribetu／登別地獄谷 - panoramio.jpg",
+     "author": "T DMY",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Oyunuma Pond, Noboribetsu Onsen, Hokkaido, April 2023 01.jpg",
+     "author": "Calistemon",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "ja": "地獄谷 (登別市)",
+    "zh": "地獄谷"
+   },
+   "buildings": "noboribetsu"
+  },
+  {
+   "id": "hakodate-yama",
+   "region": "donan",
+   "category": "landmark",
+   "coords": [
+    140.70444,
+    41.75889
+   ],
+   "elevation": 330.7,
+   "camera": {
+    "heading": 50,
+    "pitch": -24,
+    "range": 3400
+   },
+   "name": {
+    "zh-TW": "函館山夜景",
+    "ja": "函館山の夜景",
+    "en": "Mt. Hakodate Night View"
+   },
+   "summary": {
+    "zh-TW": "海拔 334 公尺的函館山，俯瞰被兩側海灣夾成扇形的市街燈火，是日本最著名的夜景之一。",
+    "ja": "標高334メートルの函館山から、両側を海に挟まれた扇形の街の灯りを見下ろす、日本有数の夜景です。",
+    "en": "From 334-m Mt. Hakodate, the city's lights fan out across a narrow isthmus between two bays — one of Japan's most famous night views."
+   },
+   "history": {
+    "zh-TW": "函館市街位於連接函館山與本島的狹長沙洲上，兩側海灣讓夜景呈現獨特的扇形輪廓。函館山曾是軍事要塞地帶，長期禁止一般人進入，直到 1946 年才開放；現在可搭纜車約 3 分鐘登頂。函館的夜景曾獲米其林綠色指南三星評價。",
+    "ja": "函館の市街は函館山と本土をつなぐ細長い砂州の上にあり、両側の海が夜景を独特の扇形に縁取ります。函館山はかつて要塞地帯で長く一般の立ち入りが禁じられ、1946年に開放されました。今はロープウェイで約3分で山頂へ。函館の夜景はミシュラン・グリーンガイドで三つ星を獲得しています。",
+    "en": "Hakodate sits on a narrow sandbar linking the mountain to the mainland, and the bays on either side give its night view a distinctive fan shape. The mountain was a military fortress zone closed to the public until 1946; today a ropeway reaches the top in about three minutes. The view has been awarded three stars by the Michelin Green Guide."
+   },
+   "tips": {
+    "zh-TW": "日落前 30 分鐘上山，可同時看到黃昏與夜景；冬季山頂非常寒冷。",
+    "ja": "日没30分前に登ると夕景から夜景まで楽しめます。冬の山頂はとても寒いので防寒を。",
+    "en": "Go up 30 minutes before sunset to see dusk turn to night. The summit is bitterly cold in winter."
+   },
+   "photos": [
+    {
+     "file": "2017-04-28 View from Mount Hakodate at night.jpg",
+     "author": "Perry Li",
+     "license": "CC BY-SA 2.0"
+    },
+    {
+     "file": "View from Mount Hakodate Japan02bs.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Hakodate-Yama - panoramio.jpg",
+     "author": "usui.mobile",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Snowy landscape from Mt. Hakodate 20231224.jpg",
+     "author": "掬茶",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "ja": "函館山",
+    "en": "Mount Hakodate",
+    "zh": "函館山"
+   },
+   "buildings": "hakodate"
+  },
+  {
+   "id": "goryokaku",
+   "region": "donan",
+   "category": "palace",
+   "coords": [
+    140.75694,
+    41.79694
+   ],
+   "elevation": 15.6,
+   "camera": {
+    "heading": 180,
+    "pitch": -40,
+    "range": 1400
+   },
+   "name": {
+    "zh-TW": "五稜郭",
+    "ja": "五稜郭",
+    "en": "Goryōkaku"
+   },
+   "summary": {
+    "zh-TW": "江戶幕府興建的星形西式城塞，是戊辰戰爭最後一役「箱館戰爭」的舞台，春天護城河邊櫻花盛開。",
+    "ja": "江戸幕府が築いた星形の西洋式城郭。戊辰戦争最後の戦い「箱館戦争」の舞台で、春は堀沿いに桜が咲き誇ります。",
+    "en": "A star-shaped Western-style fort built by the shogunate, stage of the Battle of Hakodate — the last fight of the Boshin War — with cherry blossoms along its moat in spring."
+   },
+   "history": {
+    "zh-TW": "五稜郭由蘭學者武田斐三郎設計，1864 年完工，作為箱館奉行所，以五角星形的稜堡抵禦砲擊。1868 年舊幕府軍的榎本武揚佔領此地，翌年在箱館戰爭中投降，新選組副長土方歲三也戰死於函館。五稜郭被指定為國家特別史跡，2010 年復原了箱館奉行所。",
+    "ja": "五稜郭は蘭学者・武田斐三郎の設計で1864年に完成した箱館奉行所で、星形の稜堡で砲撃に備えました。1868年に旧幕府軍の榎本武揚らが占拠し、翌年の箱館戦争で降伏。新選組副長・土方歳三もこの地で戦死しました。国の特別史跡で、2010年には箱館奉行所が復元されました。",
+    "en": "Designed by the Western-learning scholar Takeda Ayasaburō and completed in 1864 as the Hakodate magistrate's office, Goryōkaku's star-shaped bastions were built to withstand artillery. In 1868 former shogunate forces under Enomoto Takeaki seized it, surrendering the next year in the Battle of Hakodate, where the Shinsengumi's Hijikata Toshizō was killed. It is a Special Historic Site, and the magistrate's office was reconstructed in 2010."
+   },
+   "tips": {
+    "zh-TW": "登上旁邊高約 107 公尺的五稜郭塔，才能看清楚星形全貌；櫻花季約在 4 月下旬到 5 月上旬。",
+    "ja": "隣の高さ約107メートルの五稜郭タワーに上ると、星形の全体がよく見えます。桜は4月下旬〜5月上旬。",
+    "en": "Climb the 107-m Goryōkaku Tower next door to see the full star shape. Cherries bloom from late April to early May."
+   },
+   "photos": [
+    {
+     "file": "Hakodate Goryokaku Panorama 1.JPG",
+     "author": "Keihin nike",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Hakodate Magistrates Office Hakodate Hokkaido Japan01s5.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Cherry of Goryokaku 五稜郭の桜 (2497592882).jpg",
+     "author": "Yamaguchi Yoshiaki from Japan",
+     "license": "CC BY-SA 2.0"
+    },
+    {
+     "file": "Hakodate Magistrates Office Hakodate Hokkaido Japan08bs3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    }
+   ],
+   "wiki": {
+    "ja": "五稜郭",
+    "en": "Goryōkaku",
+    "zh": "五稜郭"
+   },
+   "buildings": "goryokaku"
+  },
+  {
+   "id": "motomachi",
+   "region": "donan",
+   "category": "townscape",
+   "coords": [
+    140.7124,
+    41.7647
+   ],
+   "elevation": 23.9,
+   "camera": {
+    "heading": 330,
+    "pitch": -30,
+    "range": 650
+   },
+   "name": {
+    "zh-TW": "函館元町・八幡坂與紅磚倉庫",
+    "ja": "函館 元町・八幡坂と赤レンガ倉庫",
+    "en": "Hakodate Motomachi, Hachiman-zaka & Red Brick Warehouses"
+   },
+   "summary": {
+    "zh-TW": "面向港口的坡道與教堂交織出異國風情，筆直通往海邊的八幡坂與灣區紅磚倉庫是函館的代表景色。",
+    "ja": "港を見下ろす坂道と教会が異国情緒を醸し出します。海へまっすぐ下る八幡坂とベイエリアの赤レンガ倉庫は函館を代表する景色です。",
+    "en": "Slopes and churches overlooking the harbour give Motomachi a foreign air; straight-as-an-arrow Hachiman-zaka and the bayside red-brick warehouses are Hakodate's signature views."
+   },
+   "history": {
+    "zh-TW": "函館是 1859 年日本最早開放對外貿易的港口之一，各國領事館與教會陸續在元町一帶設立。函館東正教會、天主教元町教會與 1910 年建成的舊函館區公會堂都是代表性建築。港邊的金森紅磚倉庫建於明治時代，現在改建為購物商場。",
+    "ja": "函館は1859年に日本で最初に開港した港の一つで、元町一帯には各国の領事館や教会が次々に建てられました。函館ハリストス正教会、カトリック元町教会、1910年完成の旧函館区公会堂などが代表的な建物です。港の金森赤レンガ倉庫は明治時代に建てられ、今はショッピングモールになっています。",
+    "en": "Hakodate was one of the first ports opened to foreign trade in 1859, and consulates and churches soon rose around Motomachi. Landmarks include the Russian Orthodox church, the Catholic Motomachi church and the Old Public Hall of Hakodate Ward, completed in 1910. The Kanemori red-brick warehouses by the harbour date from the Meiji era and now house shops."
+   },
+   "tips": {
+    "zh-TW": "八幡坂頂端可拍到直通港口的坡道與停泊的船；冬季坡道兩旁的行道樹會點燈。",
+    "ja": "八幡坂の上からは港へまっすぐ続く坂と停泊する船を撮影できます。冬は街路樹がイルミネーションで彩られます。",
+    "en": "From the top of Hachiman-zaka you can photograph the slope running straight down to the harbour. The trees are illuminated in winter."
+   },
+   "photos": [
+    {
+     "file": "八幡坂（Hachimanzaka) - panoramio.jpg",
+     "author": "pakku",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "風見鶏（Weathervane） - panoramio.jpg",
+     "author": "pakku",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Iai Kindergarten Hakodate Hokkaido Japan01s3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Hachimanzaka Hakodate Hokkaido pref Japan02n.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    }
+   ],
+   "wiki": {
+    "ja": "八幡坂 (函館市)",
+    "en": "Motomachi, Hakodate"
+   },
+   "buildings": "hakodate"
+  },
+  {
+   "id": "onuma",
+   "region": "donan",
+   "category": "lake",
+   "coords": [
+    140.67,
+    41.985
+   ],
+   "elevation": 129.2,
+   "camera": {
+    "heading": 20,
+    "pitch": -22,
+    "range": 4500
+   },
+   "name": {
+    "zh-TW": "大沼國定公園",
+    "ja": "大沼国定公園",
+    "en": "Ōnuma Quasi-National Park"
+   },
+   "summary": {
+    "zh-TW": "駒岳山腳下的湖泊散布著上百座小島，以小橋相連，可悠閒散步或搭遊覽船。",
+    "ja": "駒ヶ岳の麓の湖に百を超える小島が浮かび、橋でつながる島めぐりの散策や遊覧船を楽しめます。",
+    "en": "Lakes at the foot of Mt. Komagatake scattered with over a hundred islets linked by little bridges — perfect for strolling or a boat tour."
+   },
+   "history": {
+    "zh-TW": "大沼、小沼與蓴菜沼是駒岳火山噴發後，熔岩與泥流堵住河流而形成的湖泊，湖中有一百多座小島。駒岳（海拔 1,131 公尺）至今仍是活火山。這一帶在 1958 年被指定為國定公園，四季景色各異，冬季湖面結冰可體驗冰上釣魚。",
+    "ja": "大沼・小沼・蓴菜沼は、駒ヶ岳の噴火による溶岩や泥流が川をせき止めてできた湖で、百以上の小島が浮かびます。駒ヶ岳（標高1,131メートル）は今も活火山です。一帯は1958年に国定公園に指定され、四季折々の景色が楽しめ、冬は凍った湖でワカサギ釣りもできます。",
+    "en": "Ōnuma, Konuma and Junsainuma were formed when lava and mudflows from Mt. Komagatake dammed the rivers; more than a hundred islets dot the lakes. Komagatake (1,131 m) is still an active volcano. The area became a quasi-national park in 1958 and is lovely in every season — in winter you can ice-fish on the frozen lake."
+   },
+   "tips": {
+    "zh-TW": "從大沼公園站步行即可到湖邊；繞島散步道約 1 小時。",
+    "ja": "大沼公園駅から歩いてすぐ。島めぐりの散策路は約1時間です。",
+    "en": "The lake is a short walk from Ōnuma-kōen Station. The island-hopping trail takes about an hour."
+   },
+   "photos": [
+    {
+     "file": "Komagatake dusk.jpg",
+     "author": "jonny-mt",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "大沼囯立公園 Onuma Quasi National Park - panoramio.jpg",
+     "author": "lienyuan lee",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "紅葉のアーチ橋（Arch Bridge） - panoramio.jpg",
+     "author": "pakku",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Onuma Park Nanae Hokkaido Japan02bs.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    }
+   ],
+   "wiki": {
+    "ja": "大沼国定公園",
+    "en": "Ōnuma Quasi-National Park",
+    "zh": "大沼國定公園"
+   }
+  },
+  {
+   "id": "matsumae",
+   "region": "donan",
+   "category": "palace",
+   "coords": [
+    140.10839,
+    41.42983
+   ],
+   "elevation": 21.9,
+   "camera": {
+    "heading": 160,
+    "pitch": -28,
+    "range": 800
+   },
+   "name": {
+    "zh-TW": "松前城",
+    "ja": "松前城",
+    "en": "Matsumae Castle"
+   },
+   "summary": {
+    "zh-TW": "日本最後建成的日式城郭，周邊種有上萬棵櫻花，是北海道首屈一指的賞櫻名所。",
+    "ja": "日本で最後に築かれた日本式の城。周辺には一万本を超える桜が植えられ、北海道屈指の桜の名所です。",
+    "en": "The last traditional Japanese castle ever built, surrounded by more than ten thousand cherry trees — one of Hokkaido's best blossom spots."
+   },
+   "history": {
+    "zh-TW": "松前藩是江戶時代唯一位於北海道的藩，負責與愛奴人的交易。為了加強北方海防，幕府命松前藩築城，1854 年完工，成為日本最後一座日式城郭。1868 年箱館戰爭中被土方歲三率軍攻陷。天守在 1949 年失火燒毀，現在的天守為 1961 年重建。",
+    "ja": "松前藩は江戸時代に北海道にあった唯一の藩で、アイヌとの交易を担いました。北方の海防強化のため幕府の命で築城し、1854年に完成した日本最後の日本式城郭です。1868年の箱館戦争では土方歳三の軍に攻め落とされました。天守は1949年に焼失し、現在の天守は1961年に再建されたものです。",
+    "en": "Matsumae was the only feudal domain in Hokkaido during the Edo period and controlled trade with the Ainu. To strengthen northern coastal defences, the shogunate had it build this castle, completed in 1854 — the last traditional castle built in Japan. Hijikata Toshizō's forces captured it in 1868. The keep burned in 1949; the present one was rebuilt in 1961."
+   },
+   "tips": {
+    "zh-TW": "4 月下旬到 5 月中旬可欣賞多達兩百多個品種的櫻花接力綻放。",
+    "ja": "4月下旬〜5月中旬にかけて、250種以上ともいわれる桜が次々と咲きます。",
+    "en": "From late April to mid-May, over two hundred varieties of cherry bloom one after another."
+   },
+   "photos": [
+    {
+     "file": "松前城のさくら（Cherry blossom of the Matsumae Castle） - panoramio.jpg",
+     "author": "pakku",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "松前城のお堀（ Matsumae Castle） - panoramio.jpg",
+     "author": "pakku",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "血脈桜。「移り紅」（うつりべに）の様子。.jpg",
+     "author": "ほなみよしえ",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "さくらにかすむ城 - panoramio.jpg",
+     "author": "pakku",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "松前城",
+    "en": "Matsumae Castle",
+    "zh": "松前城"
+   },
+   "buildings": "matsumae"
+  },
+  {
+   "id": "farm-tomita",
+   "region": "dohoku",
+   "category": "flower",
+   "coords": [
+    142.42658,
+    43.41889
+   ],
+   "elevation": 194.5,
+   "camera": {
+    "heading": 80,
+    "pitch": -22,
+    "range": 1500
+   },
+   "name": {
+    "zh-TW": "富良野 富田農場",
+    "ja": "富良野 ファーム富田",
+    "en": "Farm Tomita, Furano"
+   },
+   "summary": {
+    "zh-TW": "七月薰衣草盛開，紫色花田與彩虹般的花帶延伸到十勝岳連峰，是北海道夏天的代表風景。",
+    "ja": "7月にはラベンダーが咲き誇り、紫の畑や虹のような花の帯が十勝岳連峰まで続く、北海道の夏を代表する風景です。",
+    "en": "In July lavender blooms in purple waves and rainbow stripes of flowers stretch toward the Tokachi range — the classic image of a Hokkaido summer."
+   },
+   "history": {
+    "zh-TW": "富良野在 1950 年代起為了生產香料油而種植薰衣草，後來因合成香料普及而大量減少。富田農場堅持保留花田，1976 年國鐵的月曆刊出這片薰衣草田的照片後聲名大噪，帶動富良野成為觀光勝地。富良野也是電視劇《來自北國》的拍攝舞台。",
+    "ja": "富良野では1950年代から香料用のラベンダー栽培が始まりましたが、合成香料の普及で畑は大きく減りました。ファーム富田は畑を残し続け、1976年に国鉄のカレンダーにこのラベンダー畑の写真が載ったことで一躍有名になり、富良野は観光地へと発展しました。ドラマ『北の国から』の舞台でもあります。",
+    "en": "Furano began growing lavender for perfume oil in the 1950s, but plantings fell sharply as synthetic fragrances spread. Farm Tomita kept its fields, and after a photo of them appeared in a Japanese National Railways calendar in 1976 they became famous, turning Furano into a major destination. Furano is also the setting of the TV drama 'From the North'."
+   },
+   "tips": {
+    "zh-TW": "薰衣草最佳時期約 7 月中下旬；農場免費入園，可品嚐薰衣草霜淇淋。",
+    "ja": "ラベンダーの見頃は7月中旬〜下旬。入園は無料で、ラベンダーソフトクリームも人気です。",
+    "en": "Lavender peaks in mid-to-late July. Entry is free — try the lavender soft-serve ice cream."
+   },
+   "photos": [
+    {
+     "file": "ファーム富田（Farm Tomita） - panoramio (4).jpg",
+     "author": "t-konno",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Furano 富良野 - panoramio (1).jpg",
+     "author": "lienyuan lee",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Nakafurano 中富良野 - panoramio.jpg",
+     "author": "lienyuan lee",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "富良野、ラベンダー、蜂 - panoramio.jpg",
+     "author": "ruiraykwok",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
+   "panorama": {
+    "file": "富良野 - panoramio.jpg",
+    "author": "chiyuen",
+    "license": "CC BY-SA 3.0",
+    "width": 3756,
+    "height": 1422
+   },
+   "wiki": {
+    "ja": "ファーム富田",
+    "en": "Farm Tomita",
+    "zh": "富田農場"
+   }
+  },
+  {
+   "id": "aoiike",
+   "region": "dohoku",
+   "category": "lake",
+   "coords": [
+    142.61403,
+    43.49358
+   ],
+   "elevation": 495.8,
+   "camera": {
+    "heading": 200,
+    "pitch": -32,
+    "range": 600
+   },
+   "name": {
+    "zh-TW": "美瑛 青池",
+    "ja": "美瑛 白金青い池",
+    "en": "Blue Pond, Biei"
+   },
+   "summary": {
+    "zh-TW": "立著枯木的池水呈現夢幻的鈷藍色，隨天氣與季節變化，冬季還有夜間點燈。",
+    "ja": "立ち枯れの木が佇む池が幻想的なコバルトブルーに輝き、天気や季節で色を変えます。冬はライトアップも。",
+    "en": "A pond of dreamlike cobalt blue around standing dead trees, its colour shifting with the weather and season, illuminated in winter."
+   },
+   "history": {
+    "zh-TW": "青池是 1988 年十勝岳噴發後，為了防範火山泥流而在美瑛川興建堤堰時，意外積水形成的人工池。含有鋁成分的白金溫泉水流入後形成膠體粒子，散射藍光而呈現藍色。2012 年一張青池照片被用作電腦作業系統的桌布，讓它聞名全球。附近還有白鬚瀑布與丘陵拼布之路。",
+    "ja": "青い池は、1988年の十勝岳の噴火後、火山泥流を防ぐため美瑛川に造られた堰堤に水がたまってできた人工の池です。アルミニウムを含む白金温泉の水が流れ込んでできるコロイドが青い光を散乱させ、青く見えるといわれます。2012年にパソコンの壁紙に写真が採用されて世界的に有名になりました。近くには白ひげの滝やパッチワークの路もあります。",
+    "en": "The Blue Pond formed by accident behind an erosion-control dam built on the Biei River after Mt. Tokachi erupted in 1988. Water from Shirogane hot springs containing aluminium creates colloidal particles that scatter blue light. A photo of the pond used as a computer desktop wallpaper in 2012 made it world-famous. Shirahige Falls and the rolling 'Patchwork Road' are nearby."
+   },
+   "tips": {
+    "zh-TW": "晴天無風的上午顏色最藍；冬季池面結冰，改以夜間點燈欣賞。",
+    "ja": "晴れて風のない午前中が最も青く見えます。冬は池が凍り、夜のライトアップで楽しめます。",
+    "en": "The blue is strongest on calm, sunny mornings. In winter the pond freezes and is lit up at night."
+   },
+   "photos": [
+    {
+     "file": "Biei Blue-pond.jpg",
+     "author": "MaedaAkihiko",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Shirogane, Biei, Kamikawa District, Hokkaido Prefecture 071-0235, Japan - panoramio (1).jpg",
+     "author": "肖红军",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Blue Pond 7 (234336299).jpeg",
+     "author": "Tomoki Nagahira",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Blue Pond 6 (234335961).jpeg",
+     "author": "Tomoki Nagahira",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "青い池",
+    "en": "Blue Pond (Biei)",
+    "zh": "青池"
+   }
+  },
+  {
+   "id": "asahidake",
+   "region": "dohoku",
+   "category": "mountain",
+   "coords": [
+    142.85472,
+    43.66389
+   ],
+   "elevation": 2273.6,
+   "camera": {
+    "heading": 250,
+    "pitch": -16,
+    "range": 5500
+   },
+   "name": {
+    "zh-TW": "大雪山 旭岳",
+    "ja": "大雪山 旭岳",
+    "en": "Asahidake, Daisetsuzan"
+   },
+   "summary": {
+    "zh-TW": "海拔 2,291 公尺的北海道最高峰，搭纜車即可到達高山植物與噴氣孔遍布的姿見之池，秋季紅葉是日本最早。",
+    "ja": "標高2,291メートルの北海道最高峰。ロープウェイで高山植物と噴気孔の広がる姿見の池へ。日本で最も早い紅葉が見られます。",
+    "en": "Hokkaido's highest peak at 2,291 m; a ropeway climbs to Sugatami Pond amid alpine flowers and steaming vents, and its autumn colours are the first in Japan."
+   },
+   "history": {
+    "zh-TW": "旭岳屬於日本面積最大的國家公園——1934 年指定的大雪山國立公園。愛奴人稱大雪山為「Kamuimintara（眾神的遊樂園）」。旭岳的西側山腹仍有活躍的噴氣孔，山上保留大片高山植物群落，9 月中旬就開始轉紅，是日本最早的紅葉。",
+    "ja": "旭岳は1934年に指定された日本最大の国立公園・大雪山国立公園に含まれます。アイヌの人々は大雪山を「カムイミンタラ（神々の遊ぶ庭）」と呼びました。旭岳の西側の斜面には今も活発な噴気孔があり、広大な高山植物の群落が残ります。9月中旬には紅葉が始まり、日本で最も早い紅葉として知られます。",
+    "en": "Asahidake lies in Daisetsuzan National Park, Japan's largest, designated in 1934. The Ainu called the Daisetsuzan range 'Kamuimintara', the playground of the gods. Active vents still steam on Asahidake's western slope, vast alpine plant communities thrive, and the leaves start turning in mid-September — Japan's earliest autumn colours."
+   },
+   "tips": {
+    "zh-TW": "山上即使夏天也只有十幾度，請帶外套；登頂需要登山裝備。",
+    "ja": "山上は夏でも10℃台なので上着を。山頂までは登山装備が必要です。",
+    "en": "Even in summer it's only in the teens °C up top — bring a jacket. Reaching the summit requires proper hiking gear."
+   },
+   "photos": [
+    {
+     "file": "140724 Asahi-dake and Sugatami-no-ike Hokkaido Japan01bs3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "140724 Asahi-dake Hokkaido Japan08s3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "チングルマの草原（The grassy plain of the Geum pentapetalum ） - panoramio.jpg",
+     "author": "pakku",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "裾合平の彩り（Colors of the mountain） - panoramio.jpg",
+     "author": "pakku",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "panorama": {
+    "file": "140724 Asahi-dake Hokkaido Japan10s3.jpg",
+    "author": "663highland",
+    "license": "CC BY 2.5",
+    "width": 5625,
+    "height": 1856
+   },
+   "wiki": {
+    "ja": "旭岳",
+    "en": "Asahi-dake",
+    "zh": "旭岳"
+   }
+  },
+  {
+   "id": "soya-misaki",
+   "region": "dohoku",
+   "category": "cape",
+   "coords": [
+    141.93665,
+    45.52277
+   ],
+   "elevation": 1.2,
+   "camera": {
+    "heading": 30,
+    "pitch": -20,
+    "range": 1800
+   },
+   "name": {
+    "zh-TW": "宗谷岬（日本最北端）",
+    "ja": "宗谷岬（日本最北端）",
+    "en": "Cape Sōya (Japan's Northern Tip)"
+   },
+   "summary": {
+    "zh-TW": "日本最北端的岬角，立著三角形的「日本最北端之地碑」，晴天時可遠眺約 43 公里外的庫頁島。",
+    "ja": "日本の最北端の岬で、三角形の「日本最北端の地の碑」が立ちます。晴れた日には約43キロ先のサハリンが見えます。",
+    "en": "The northernmost point of Japan's main islands, marked by a triangular monument; on clear days you can see Sakhalin about 43 km away."
+   },
+   "history": {
+    "zh-TW": "宗谷岬位於北緯 45 度 31 分，面向宗谷海峽。岬上有探險家間宮林藏的雕像，他在 1808 至 1809 年間從這一帶出發探查庫頁島，證實其為島嶼，海峽因此被稱為「間宮海峽」。日本最北端之地碑以北極星的一角為設計意象。",
+    "ja": "宗谷岬は北緯45度31分、宗谷海峡に面しています。岬には探検家・間宮林蔵の像があり、林蔵は1808〜1809年にこの地方から樺太（サハリン）へ渡って探検し、島であることを確かめました。そのため樺太と大陸の間の海峡は「間宮海峡」と呼ばれます。日本最北端の地の碑は北極星の一角をイメージしたデザインです。",
+    "en": "Cape Sōya lies at 45°31′N, facing the Sōya Strait. A statue honours the explorer Mamiya Rinzō, who set out from this area in 1808–09 to survey Sakhalin and confirmed it was an island — the strait between Sakhalin and the mainland bears his name. The monument's design represents one point of the North Star."
+   },
+   "tips": {
+    "zh-TW": "從稚內站搭巴士約 50 分鐘；附近商店可購買「最北端到達證明書」。",
+    "ja": "稚内駅からバスで約50分。近くの店で「最北端到着証明書」を買えます。",
+    "en": "About 50 minutes by bus from Wakkanai Station. Nearby shops sell a 'northernmost point' arrival certificate."
+   },
+   "photos": [
+    {
+     "file": "The Northernmost Point in Japan - panoramio.jpg",
+     "author": "Mamusi Taka",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "オホーツク海 (Sea of Okhotsk) at Soyamisaki - panoramio.jpg",
+     "author": "Benford Choi",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "日本最北の碑と間宮林蔵の銅像 - panoramio.jpg",
+     "author": "Mamusi Taka",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Wakkanai deers (52357473419).jpg",
+     "author": "Raita Futo from Tokyo, Japan",
+     "license": "CC BY 2.0"
+    }
+   ],
+   "wiki": {
+    "ja": "宗谷岬",
+    "en": "Cape Sōya",
+    "zh": "宗谷岬"
+   },
+   "buildings": "wakkanai"
+  },
+  {
+   "id": "rishiri",
+   "region": "dohoku",
+   "category": "mountain",
+   "coords": [
+    141.242,
+    45.1786
+   ],
+   "elevation": 1709.3,
+   "camera": {
+    "heading": 150,
+    "pitch": -14,
+    "range": 22000
+   },
+   "name": {
+    "zh-TW": "利尻島（利尻富士）",
+    "ja": "利尻島（利尻富士）",
+    "en": "Rishiri Island (Rishiri Fuji)"
+   },
+   "summary": {
+    "zh-TW": "海拔 1,721 公尺的利尻山從海面拔地而起，被稱為「利尻富士」；利尻昆布與海膽聞名全國。",
+    "ja": "標高1,721メートルの利尻山が海からそびえる「利尻富士」。利尻昆布とウニは全国に知られます。",
+    "en": "1,721-m Mt. Rishiri rises straight from the sea as the 'Fuji of Rishiri'; the island's kelp and sea urchin are famous across Japan."
+   },
+   "history": {
+    "zh-TW": "利尻島幾乎整座島就是一座火山——利尻山，周長約 60 公里。島嶼與鄰近的禮文島、北海道本島的薩洛別濕原同屬利尻禮文薩洛別國立公園。利尻昆布是高級高湯的原料，夏季的海膽產季吸引許多饕客。",
+    "ja": "利尻島は島全体がほぼ一つの火山・利尻山でできた、周囲約60キロの島です。隣の礼文島や北海道本島のサロベツ原野とともに利尻礼文サロベツ国立公園に含まれます。利尻昆布は高級なだしの素材として知られ、夏のウニの季節には多くの食通が訪れます。",
+    "en": "Rishiri is essentially a single volcano, Mt. Rishiri, with a coastline of about 60 km. With neighbouring Rebun Island and the Sarobetsu wetlands on the mainland, it forms Rishiri-Rebun-Sarobetsu National Park. Rishiri kelp is prized for top-quality dashi, and the summer sea-urchin season draws food lovers from all over Japan."
+   },
+   "tips": {
+    "zh-TW": "從稚內港搭渡輪約 1 小時 40 分鐘；姬沼可拍到倒映的利尻山。",
+    "ja": "稚内港からフェリーで約1時間40分。姫沼では湖面に映る利尻山を撮影できます。",
+    "en": "About 1 hour 40 minutes by ferry from Wakkanai. Himenuma pond reflects the mountain beautifully."
+   },
+   "photos": [
+    {
+     "file": "Mount Rishiri (52357401003).jpg",
+     "author": "Raita Futo from Tokyo, Japan",
+     "license": "CC BY 2.0"
+    },
+    {
+     "file": "利尻富士からの眺め - panoramio.jpg",
+     "author": "okiebi",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Mount Rishiri rocks (52357475919).jpg",
+     "author": "Raita Futo from Tokyo, Japan",
+     "license": "CC BY 2.0"
+    },
+    {
+     "file": "130727 Himenuma Rishiri Island Hokkaido Japan01s3.jpg",
+     "author": "663highland",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "ja": "利尻島",
+    "en": "Rishiri Island",
+    "zh": "利尻島"
+   }
+  },
+  {
+   "id": "shiretoko",
+   "region": "doto",
+   "category": "nature",
+   "coords": [
+    145.08111,
+    44.12556
+   ],
+   "elevation": 244.1,
+   "camera": {
+    "heading": 60,
+    "pitch": -24,
+    "range": 3200
+   },
+   "name": {
+    "zh-TW": "知床五湖",
+    "ja": "知床五湖",
+    "en": "Shiretoko Five Lakes"
+   },
+   "summary": {
+    "zh-TW": "世界自然遺產知床半島上的五座湖泊，高架木棧道可眺望湖面與知床連山，也是棕熊的棲地。",
+    "ja": "世界自然遺産・知床半島の五つの湖。高架木道から湖と知床連山を望め、ヒグマのすみかでもあります。",
+    "en": "Five lakes on the World Heritage Shiretoko Peninsula, viewed from an elevated boardwalk against the Shiretoko range — and home to brown bears."
+   },
+   "history": {
+    "zh-TW": "「知床」源自愛奴語「Sir-etok」，意為「大地的盡頭」。知床半島因流冰帶來豐富養分，形成海洋與陸地生態系相連的獨特環境，2005 年登錄為聯合國教科文組織世界自然遺產。知床五湖的高架木棧道全長約 800 公尺，可安全前往第一湖；走地面步道則需參加講習或由導遊帶領。",
+    "ja": "「知床」はアイヌ語の「シリエトク（大地の果て）」に由来します。流氷がもたらす豊かな栄養により、海と陸の生態系がつながる独特の自然が育まれ、2005年にユネスコ世界自然遺産に登録されました。知床五湖の高架木道は約800メートルで、一湖まで安全に歩けます。地上遊歩道を歩くにはレクチャーの受講やガイドの同行が必要です。",
+    "en": "'Shiretoko' comes from the Ainu 'Sir-etok', meaning 'end of the earth'. Nutrients carried by the drift ice link marine and land ecosystems in a unique way, and the peninsula became a UNESCO World Natural Heritage Site in 2005. The 800-m elevated boardwalk at the Five Lakes leads safely to the first lake; walking the ground trails requires a briefing or a guide."
+   },
+   "tips": {
+    "zh-TW": "棕熊活動期地面步道限制較多，請依現場規定；冬季道路封閉。",
+    "ja": "ヒグマの活動期は地上遊歩道に制限があります。現地のルールに従ってください。冬は道路が閉鎖されます。",
+    "en": "Ground trails are restricted when bears are active — follow on-site rules. The road closes in winter."
+   },
+   "photos": [
+    {
+     "file": "140829 At Shiretoko Goko Lakes Hokkaido Japan02n.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "140829 Ichiko of Shiretoko Goko Lakes Hokkaido Japan04s3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "140829 At Shiretoko Goko Lakes Hokkaido Japan09s3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "140829 Ichiko of Shiretoko Goko Lakes Hokkaido Japan02s5.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    }
+   ],
+   "panorama": {
+    "file": "140829 Ichiko of Shiretoko Goko Lakes Hokkaido Japan11s3.jpg",
+    "author": "663highland",
+    "license": "CC BY 2.5",
+    "width": 8192,
+    "height": 1856
+   },
+   "wiki": {
+    "ja": "知床五湖",
+    "en": "Shiretoko Goko Lakes",
+    "zh": "知床五湖"
+   }
+  },
+  {
+   "id": "lake-mashu",
+   "region": "doto",
+   "category": "lake",
+   "coords": [
+    144.535,
+    43.573
+   ],
+   "elevation": 351.3,
+   "camera": {
+    "heading": 300,
+    "pitch": -20,
+    "range": 6000
+   },
+   "name": {
+    "zh-TW": "摩周湖",
+    "ja": "摩周湖",
+    "en": "Lake Mashū"
+   },
+   "summary": {
+    "zh-TW": "世界上透明度最高的湖泊之一，被稱為「摩周藍」的深藍湖面常被霧籠罩，又名「霧之摩周湖」。",
+    "ja": "世界有数の透明度を誇るカルデラ湖。「摩周ブルー」の湖面はしばしば霧に包まれ、「霧の摩周湖」とも呼ばれます。",
+    "en": "One of the clearest lakes in the world — its deep 'Mashū Blue' water is often shrouded in fog, hence 'misty Lake Mashū'."
+   },
+   "history": {
+    "zh-TW": "摩周湖是約 7,000 年前火山噴發形成的破火山口湖，沒有河川流入或流出。1931 年曾測得 41.6 公尺的透明度，當時為世界紀錄。湖中央的小島「Kamuishu」意為神之島。湖岸是陡峭的火口壁，無法下到湖邊，只能從展望台眺望。屬阿寒摩周國立公園。",
+    "ja": "摩周湖は約7,000年前の噴火でできたカルデラ湖で、流れ込む川も流れ出す川もありません。1931年には透明度41.6メートルを記録し、当時の世界一でした。湖の中央の小島「カムイシュ」は「神の島」を意味します。湖岸は険しい火口壁で湖畔へは下りられず、展望台から眺めます。阿寒摩周国立公園に含まれます。",
+    "en": "Lake Mashū is a caldera lake formed about 7,000 years ago, with no rivers flowing in or out. In 1931 its transparency was measured at 41.6 m, then a world record. The islet in the centre, Kamuishu, means 'island of the gods'. Steep crater walls make the shore unreachable, so visitors view it from observation decks. It lies in Akan-Mashū National Park."
+   },
+   "tips": {
+    "zh-TW": "第一展望台設施最完善；霧多時可改去裏摩周展望台碰碰運氣。",
+    "ja": "第一展望台が最も設備が整っています。霧の日は裏摩周展望台も試してみて。",
+    "en": "The No. 1 observatory has the best facilities. On foggy days, try the Ura-Mashū observatory on the other side."
+   },
+   "photos": [
+    {
+     "file": "Hokkaido, Japan, Lake Mashū, 2008.jpg",
+     "author": "Miya.m",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "摩周湖 Lake Mashu-ko - panoramio.jpg",
+     "author": "lienyuan lee",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Mashuko lake 摩周湖 (3535207911).jpg",
+     "author": "Yamaguchi Yoshiaki from Japan",
+     "license": "CC BY-SA 2.0"
+    },
+    {
+     "file": "Lake Mashū Japan during wintertime in Akan National Park Hokkaidō.jpg",
+     "author": "Kpravin2",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "panorama": {
+    "file": "Lake Mashū.jpg",
+    "author": "Photos of Japan",
+    "license": "CC0",
+    "width": 13883,
+    "height": 4433
+   },
+   "wiki": {
+    "ja": "摩周湖",
+    "en": "Lake Mashū",
+    "zh": "摩周湖"
+   }
+  },
+  {
+   "id": "lake-akan",
+   "region": "doto",
+   "category": "lake",
+   "coords": [
+    144.095,
+    43.435
+   ],
+   "elevation": 420.0,
+   "camera": {
+    "heading": 330,
+    "pitch": -24,
+    "range": 3500
+   },
+   "name": {
+    "zh-TW": "阿寒湖與愛奴村",
+    "ja": "阿寒湖とアイヌコタン",
+    "en": "Lake Akan & Ainu Kotan"
+   },
+   "summary": {
+    "zh-TW": "以球狀綠藻「綠球藻」聞名的湖泊，湖畔有北海道最大的愛奴聚落，可欣賞傳統舞蹈與工藝。",
+    "ja": "まりもで知られる湖。湖畔には北海道最大のアイヌコタンがあり、古式舞踊や工芸に触れられます。",
+    "en": "A lake famous for its spherical marimo algae, with Hokkaido's largest Ainu village on its shore, where traditional dance and crafts live on."
+   },
+   "history": {
+    "zh-TW": "阿寒湖的綠球藻（毬藻）會長成直徑可達 30 公分的球體，1952 年被指定為國家特別天然紀念物。湖畔的「阿寒湖愛奴村」是北海道最大的愛奴聚落，劇場上演登錄為聯合國教科文組織無形文化遺產的愛奴古式舞蹈。阿寒在 1934 年成為日本最早的國立公園之一。",
+    "ja": "阿寒湖のまりもは直径30センチほどの球体に育つこともあり、1952年に国の特別天然記念物に指定されました。湖畔の「阿寒湖アイヌコタン」は北海道最大のアイヌの集落で、シアターではユネスコ無形文化遺産のアイヌ古式舞踊が上演されます。阿寒は1934年に日本で最初期の国立公園の一つに指定されました。",
+    "en": "Lake Akan's marimo algae can grow into balls up to about 30 cm across and were designated a Special Natural Monument in 1952. The lakeside Akanko Ainu Kotan is Hokkaido's largest Ainu community, and its theatre stages traditional Ainu dance, inscribed on UNESCO's Intangible Heritage list. Akan became one of Japan's first national parks in 1934."
+   },
+   "tips": {
+    "zh-TW": "可搭遊覽船到綠球藻展示觀察中心；冬季湖面結冰可體驗冰上活動。",
+    "ja": "遊覧船でまりも展示観察センターへ。冬は凍った湖で氷上アクティビティを楽しめます。",
+    "en": "Take the sightseeing boat to the marimo exhibition centre. In winter the frozen lake hosts ice activities."
+   },
+   "photos": [
+    {
+     "file": "阿寒湖 Akan Lake - panoramio.jpg",
+     "author": "lienyuan lee",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Lake Akan Kushiro Hokkaido Japan03s3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Ainu Kotan Akan Kushiro Hokkaido Japan01s3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Ainu Kotan Akan Kushiro Hokkaido Japan03s3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    }
+   ],
+   "wiki": {
+    "ja": "阿寒湖",
+    "en": "Lake Akan",
+    "zh": "阿寒湖"
+   },
+   "buildings": "akan"
+  },
+  {
+   "id": "kushiro-shitsugen",
+   "region": "doto",
+   "category": "nature",
+   "coords": [
+    144.38856,
+    43.07175
+   ],
+   "elevation": 3.6,
+   "camera": {
+    "heading": 330,
+    "pitch": -20,
+    "range": 8000
+   },
+   "name": {
+    "zh-TW": "釧路濕原",
+    "ja": "釧路湿原",
+    "en": "Kushiro Marsh"
+   },
+   "summary": {
+    "zh-TW": "日本最大的濕原，蜿蜒的釧路川穿過一望無際的蘆葦原，是國家特別天然紀念物丹頂鶴的棲地。",
+    "ja": "日本最大の湿原。どこまでも続くヨシ原を釧路川が蛇行し、特別天然記念物タンチョウのすみかです。",
+    "en": "Japan's largest wetland, where the Kushiro River meanders through endless reed beds — home of the red-crowned crane."
+   },
+   "history": {
+    "zh-TW": "釧路濕原是約 6,000 年前海水退去後形成的濕地。1980 年成為日本第一個登錄《拉姆薩公約》的濕地，1987 年被指定為國立公園。丹頂鶴在 20 世紀初一度被認為已經滅絕，1924 年在此重新發現僅十幾隻，經過長年的保育與冬季餵食，如今數量已大幅回升。",
+    "ja": "釧路湿原は約6,000年前に海が退いた後にできた湿地です。1980年に日本で初めてラムサール条約に登録され、1987年には国立公園に指定されました。タンチョウは20世紀初めに絶滅したと考えられていましたが、1924年にこの地で十数羽が再発見され、長年の保護と冬の給餌で大きく数を回復しています。",
+    "en": "Kushiro Marsh formed as the sea retreated about 6,000 years ago. In 1980 it became Japan's first wetland registered under the Ramsar Convention, and it was made a national park in 1987. Red-crowned cranes were thought extinct in the early 20th century, until a dozen or so were rediscovered here in 1924; decades of protection and winter feeding have brought their numbers back strongly."
+   },
+   "tips": {
+    "zh-TW": "點「展望台視角」飛到細岡展望台，可看到釧路川蜿蜒的經典景色；冬季在鶴居村一帶觀賞丹頂鶴。",
+    "ja": "「展望台から見る」で細岡展望台へ。釧路川の蛇行の絶景が見られます。冬は鶴居村周辺でタンチョウを観察できます。",
+    "en": "Tap 'Viewpoint' to fly to the Hosooka observatory for the classic view of the meandering river. In winter, watch cranes around Tsurui village."
+   },
+   "photos": [
+    {
+     "file": "Kushirositsugen Hosooka Tenboudai01.jpg",
+     "author": "欅 (Keyaki)",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "釧路湿原（Wetland） - panoramio.jpg",
+     "author": "pakku",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "釧路川 - panoramio (3).jpg",
+     "author": "くろふね",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Iwabokki water gate (new) - panoramio.jpg",
+     "author": "pakku",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "viewpoint": {
+    "coords": [
+     144.44933,
+     43.09811
+    ],
+    "elevation": 56.6
+   },
+   "wiki": {
+    "ja": "釧路湿原",
+    "en": "Kushiro-shitsugen National Park"
+   }
+  },
+  {
+   "id": "abashiri",
+   "region": "doto",
+   "category": "coast",
+   "coords": [
+    144.27356,
+    44.02064
+   ],
+   "elevation": 5.8,
+   "camera": {
+    "heading": 0,
+    "pitch": -22,
+    "range": 3500
+   },
+   "name": {
+    "zh-TW": "網走 鄂霍次克海流冰",
+    "ja": "網走 オホーツク海の流氷",
+    "en": "Abashiri & the Okhotsk Drift Ice"
+   },
+   "summary": {
+    "zh-TW": "每年 1 到 3 月，流冰從遠方漂來覆蓋鄂霍次克海，可搭破冰觀光船「極光號」近距離觀賞。",
+    "ja": "毎年1〜3月、はるか北から流氷がオホーツク海を埋め尽くします。砕氷観光船「おーろら」で間近に体験できます。",
+    "en": "Every January to March drift ice fills the Sea of Okhotsk; the icebreaker 'Aurora' takes you right into it."
+   },
+   "history": {
+    "zh-TW": "鄂霍次克海的流冰源自黑龍江（阿穆爾河）河口一帶結凍的海冰，隨風與海流南下，北海道沿岸是北半球流冰能到達的最南端海域之一。網走也因 1890 年設立的網走監獄而聞名，現在的「博物館網走監獄」保存了明治時代的監獄建築。",
+    "ja": "オホーツク海の流氷は、アムール川河口付近で凍った海氷が風や海流に乗って南下してくるもので、北海道沿岸は北半球で流氷が届く最も南の海の一つです。網走は1890年に設けられた網走監獄でも知られ、現在の「博物館網走監獄」には明治時代の監獄の建物が保存されています。",
+    "en": "The Okhotsk drift ice forms as sea ice near the mouth of the Amur River and drifts south on winds and currents; Hokkaido's coast is among the southernmost places in the Northern Hemisphere that drift ice reaches. Abashiri is also known for its prison, established in 1890; the Abashiri Prison Museum preserves its Meiji-era buildings."
+   },
+   "tips": {
+    "zh-TW": "流冰期約為 1 月下旬到 3 月上旬，船班需事先預約；鄂霍次克流冰館全年可體驗零下 15 度的流冰。",
+    "ja": "流氷の時期は1月下旬〜3月上旬頃で、砕氷船は予約がおすすめ。オホーツク流氷館では一年中マイナス15℃の流氷体験ができます。",
+    "en": "Drift ice usually arrives from late January to early March; book the icebreaker ahead. The Okhotsk Ryūhyō Museum lets you touch drift ice at −15 °C year-round."
+   },
+   "photos": [
+    {
+     "file": "Icebreaker Aurora on drift ice at Sea of Okhost.jpg",
+     "author": "Lkj12344321",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Ryuhyo abashiri oki.JPG",
+     "author": "日:Muramasa",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "130713 Abashiri Prison Museum Abashiri Hokkaido Japan08n.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Abashiri Michinoeki05.JPG",
+     "author": "221.20 (talk)",
+     "license": "Public domain"
+    }
+   ],
+   "panorama": {
+    "file": "Abashiri01.JPG",
+    "author": "221.20 (talk)",
+    "license": "Public domain",
+    "width": 2993,
+    "height": 997
+   },
+   "wiki": {
+    "ja": "網走市",
+    "en": "Abashiri",
+    "zh": "網走市"
+   },
+   "buildings": "abashiri"
+  }
+ ]
+}
